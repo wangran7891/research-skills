@@ -1,0 +1,83 @@
+# Whole-Chip System Specification Ledger (Unipolar TFT / OTFT)
+# Copy to the task workdir and fill every section BEFORE modifying any subcircuit.
+
+project:
+  name: "<PROJECT_NAME>"
+  target_system: "<e.g., 8-bit Unipolar pTFT SAR ADC>"
+  carrier_type: "p-type"                # p-type | n-type (unipolar only)
+  l_min_um: 3.0
+  rc_w_nominal_kohm_cm: 10.0            # Contact resistance normalized by width
+  rc_w_bounds_kohm_cm: [5.0, 15.0]
+  dut_resistors_allowed: 0              # Hard invariant: strictly 0 in DUT
+
+# 1. Global Timing Ledger (Single External Clock Architecture)
+timing:
+  external_clocks_max: 1                # Target 1xCLK (+ optional RST)
+  target_slot_us: 225.0                 # Bit-slot period (T_CLK)
+  slots_per_conversion: 12              # e.g., Sample + 10 redundant bits + Commit
+  target_fs_sps: 370.0                  # >= 1e6 / (target_slot_us * slots_per_conversion)
+  worst_corner_digital_fmax_khz: 7.0    # Must exceed (1000 / target_slot_us) * 1.4
+  slot_breakdown_us:
+    t_az_release: 80.0                  # Auto-zero full chain release (worst corner)
+    t_az_to_eval_guard: 12.0            # Deadtime margin after AZ release
+    t_cdac_settle_0p1lsb: 32.0          # Top-plate settle (may overlap preamp)
+    t_preamp_settle_5pct: 60.0          # Multi-stage preamp settle
+    t_regen_to_rail: 30.0               # Latch regeneration to 90%/10% rails
+    t_snapshot_window: 25.0             # Gated snapshot practical capture window
+    t_sar_writeback_setup: 15.0         # Isolated bit-cell writeback
+    unallocated_dead_idle_max_us: 15.0  # Flag waste if idle gap exceeds this
+
+# 2. Three-Rail Power Ledger (Full-Chip Accounting)
+power_uw:
+  baseline_total_uw: 3350.0             # Reference baseline for A/B comparison
+  target_total_uw: 1500.0
+  rails:
+    va_analog_max_uw: 250.0
+    vlogic_digital_max_uw: 600.0
+    vtune_bias_max_uw: 650.0
+  by_block_budget_uw:
+    comparator_preamp_latch: 180.0
+    cdac_decoder_and_shifters: 700.0
+    sar_fsm_and_registers: 450.0
+    snapshot_and_clock_gen: 170.0
+
+# 3. Accuracy & Error Budget Ledger (in LSB)
+accuracy:
+  resolution_bits: 8
+  vref_span_v: 1.0                      # Full-scale differential/single span
+  lsb_mv: 3.90625
+  redundancy_correction_lsb: 6.0        # Total digital redundancy window
+  error_sources_lsb:
+    cdac_cap_mismatch_dnl_min: -0.75    # Must stay > -1.0 LSB (no missing codes)
+    cdac_cap_mismatch_inl_p95: 0.80     # At target sigma(dC/C) e.g. 2%
+    cdac_bridge_parasitic_shift: 0.05   # Under +/-15% bridge-node parasitic shift
+    comp_offset_worst_p95: 2.00         # Must stay well inside redundancy window
+    comp_hysteresis_max: 0.00           # Strict zero-hysteresis target
+    settle_and_kickback_residual: 0.25
+  target_enob_bits: 7.2
+  target_sndr_db: 45.0
+  target_sfdr_db: 52.0
+
+# 4. Orthogonal Off-Chip Knob Intersection Ledger
+knobs:
+  va_v: { nominal: 10.5, sweep_pct: [-5, 5] }
+  vlogic_v: { nominal: 6.0, sweep_pct: [-5, 5] }
+  vtune_v: { nominal: -8.0, shared_window_min_v: 0.50 }
+  iref_na: { nominal: 300.0, range_na: [200.0, 500.0] }
+  fclk_khz: { nominal: 4.44, rc_envelope_khz: [2.5, 6.0] }
+
+# 5. Inter-Block Interface & Load Contracts
+interfaces:
+  top_plate_cm_window_v: [2.25, 3.75]
+  preamp_latch_seed_min_ratio: 4.0      # >= 4x latch offset budget at +/-1 LSB
+  az_gate_min_depth_v: -6.0             # Ensure full AZ switch conduction
+  az_residual_before_eval_max_mv: 0.5
+  snapshot_input_kickback_max_v: 0.15
+  snapshot_edge_max_us: 10.0            # gin_on/off, ghold_on/off all <= 10 us
+  snapshot_driver_model: "real_comp_output_and_worst_rc"
+
+# 6. Area, Capacitance & Pin Constraints
+physical:
+  comparator_explicit_cap_max_pf: 48.0
+  total_chip_area_max_mm2: 2.0
+  external_timing_pins_max: 2           # e.g., CLK + RST only

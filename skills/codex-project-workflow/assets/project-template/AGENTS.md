@@ -1,0 +1,8 @@
+# Project behavioral rules
+
+- Before a substantive task, read existing project status, decisions, relevant historical attempts and user constraints. Reuse earlier results instead of repeating unsuccessful work without new evidence.
+- State actual project, responsible work conversation, task, acceptance and output directory. Assign each worker an independent authorized versioned path; preserve other work and existing originals.
+- Keep generated temporary code, exploratory data, logs, caches and debug artifacts in the separate durable work/archive root configured in WORKSPACE.json. Only selected verified final deliverables (including deliverable source code/designs) and project metadata enter the project worktree; never copy a whole run blindly. Preserve external exploration history through work: references and manifests.
+- Experiment with explicit hypothesis and acceptance; preserve scripts/parameters, actual data, negative outcomes and limitations. Classify fact vs inference and link evidence. Do not convert a planned check into a confirmed result.
+- At closure, reopen and verify actual artifacts, archive output, editable source and evidence by version. Maintain TASKS, PROGRESS, WORKTREE, HISTORY and DECISIONS when applicable. DOING/REVIEW/HOLD/DONE mean different things. Only declare completion after specified acceptance; preserve prior and superseded versions.
+- Keep domain/process specifics and personal/private data out of portable instructions. Use authorized tool and file scope; do not overwrite, delete or move existing files unasked. Follow existing Git worktree/commit conventions; no unsolicited initialization, commit or push. Do not maintain duplicate external boards without explicit direction.

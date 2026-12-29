@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "mode": "UNCONFIGURED",
+  "technology": null,
+  "polarity": null,
+  "topology": null,
+  "target": {
+    "mid_gain_dB": null,
+    "upper_Hz": null,
+    "power_limit_uW": null,
+    "load": {
+      "kind": null,
+      "pF": null
+    },
+    "extra_each_pF": null,
+    "vout_diff_Vpp": null
+  },
+  "node_V": {
+    "VDD": null,
+    "VSS": null,
+    "IN_CM": null,
+    "OUT_CM": null,
+    "TAIL": null,
+    "BIAS": null
+  },
+  "geometry": {
+    "Wf_um": null,
+    "L_um": null,
+    "branch_current_nA": null,
+    "max_nf": null,
+    "max_finger_um": null,
+    "intended_layout": null
+  },
+  "table": {
+    "lot": null,
+    "sample": null,
+    "direction": null,
+    "temp_C": null,
+    "hg_V": null,
+    "hd_V": null,
+    "contact_basis": null,
+    "rc_definition": null,
+    "add_series": null
+  },
+  "checks": {
+    "max_kcl_fraction": null,
+    "max_gds_over_id_per_V": null,
+    "min_plateau_margin_V": null
+  },
+  "adapter": {
+    "model_name": null,
+    "geometry_basis": null,
+    "card_supplied": null,
+    "simulator": null
+  }
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 550" width="700" height="550">
+<title>p-channel reference-biased differential pair</title>
+<rect width="700" height="550" fill="white"/>
+<g fill="none" stroke="black" stroke-width="2.5" stroke-linejoin="round">
+<path d="M318 48 H572 M350 48 V68 M572 48 V68"/>
+<text x="350" y="34" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">VDD</text>
+<circle cx="350" cy="48" r="4" fill="black"/>
+<g id="M5"><g transform="translate(350 110) scale(1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="321" y="115" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">5</tspan></text></g>
+<g id="M6"><g transform="translate(572 110) scale(-1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="601" y="115" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">6</tspan></text></g>
+<path d="M394 110 H528 M572 152 V166 H488 V110 M572 166 H635"/>
+<circle cx="488" cy="110" r="4" fill="black"/>
+<circle cx="572" cy="166" r="4" fill="black"/>
+<circle cx="635" cy="166" r="5" fill="white"/>
+<text x="626" y="151" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">BIAS</text>
+<path d="M350 152 V196 M200 196 H500 M200 196 V218 M500 196 V218"/>
+<circle cx="350" cy="196" r="4" fill="black"/>
+<text x="380" y="185" font-family="serif" font-size="15" text-anchor="middle" stroke="none" fill="black">TAIL</text>
+<g id="M1"><g transform="translate(200 260) scale(-1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="229" y="265" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">1</tspan></text></g>
+<g id="M3"><g transform="translate(200 407) scale(-1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="229" y="412" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">3</tspan></text></g>
+<path d="M156 260 H90 M200 302 V365 M200 333 H90 M200 449 V478 M156 407 H139 V478"/>
+<circle cx="90" cy="260" r="5" fill="white"/>
+<circle cx="90" cy="333" r="5" fill="white"/>
+<circle cx="200" cy="333" r="4" fill="black"/>
+<circle cx="200" cy="478" r="4" fill="black"/>
+<text x="90" y="245" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">INP</text>
+<text x="90" y="318" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">OUTM</text>
+<g id="M2"><g transform="translate(500 260) scale(1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="471" y="265" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">2</tspan></text></g>
+<g id="M4"><g transform="translate(500 407) scale(1 1)">
+<path d="M0 -42 V-20 H13 V20 H0 V42 M13 -26 V26 M21 -22 V22 M33 0 H44"/>
+<circle cx="27" cy="0" r="6" fill="white"/>
+</g>
+<text x="471" y="412" font-family="serif" font-size="23" font-style="italic" text-anchor="middle" stroke="none" fill="black">M<tspan dy="5" font-size="16">4</tspan></text></g>
+<path d="M544 260 H610 M500 302 V365 M500 333 H610 M500 449 V478 M544 407 H561 V478"/>
+<circle cx="610" cy="260" r="5" fill="white"/>
+<circle cx="610" cy="333" r="5" fill="white"/>
+<circle cx="500" cy="333" r="4" fill="black"/>
+<circle cx="500" cy="478" r="4" fill="black"/>
+<text x="610" y="245" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">INM</text>
+<text x="610" y="318" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">OUTP</text>
+<path d="M139 478 H561"/>
+<text x="350" y="504" font-family="serif" font-size="21" text-anchor="middle" stroke="none" fill="black">VSS</text>
+<text x="350" y="535" font-family="serif" font-size="15" text-anchor="middle" stroke="none" fill="black">DEMO_ONLY   /   NOFAB      ·      D G S netlist      ·      external load omitted</text>
+</g></svg>

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "mode": "DEMO_ONLY",
+  "polarity": "p",
+  "topology": "DIODE_DIFF6",
+  "target": {
+    "mid_gain_dB": 5,
+    "upper_Hz": 1500,
+    "power_limit_uW": 6,
+    "load": {
+      "kind": "bridge",
+      "pF": 12
+    },
+    "extra_each_pF": 6,
+    "vout_diff_Vpp": 0.16
+  },
+  "node_V": {
+    "VDD": 5.4,
+    "VSS": 0,
+    "IN_CM": 2.4,
+    "OUT_CM": 1.8,
+    "TAIL": 3.6,
+    "BIAS": 3.6
+  },
+  "geometry": {
+    "Wf_um": 144,
+    "L_um": 12,
+    "branch_current_nA": 240,
+    "max_nf": 24,
+    "max_finger_um": 144,
+    "intended_layout": "interdigitated_shared_teeth"
+  },
+  "table": {
+    "lot": "FICTION",
+    "sample": "TOY01",
+    "direction": "F",
+    "temp_C": 25,
+    "hg_V": 0.1,
+    "hd_V": 0.2,
+    "contact_basis": "external_included",
+    "rc_definition": "total_pair_kohm_cm",
+    "add_series": false
+  },
+  "checks": {
+    "max_kcl_fraction": 0.025,
+    "max_gds_over_id_per_V": 0.07,
+    "min_plateau_margin_V": 0.1
+  },
+  "adapter": {
+    "model_name": "PUNIT",
+    "geometry_basis": "effective",
+    "card_supplied": false,
+    "simulator": "none"
+  }
+}

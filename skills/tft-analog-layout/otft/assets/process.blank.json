@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "mode": "UNCONFIGURED",
+  "reference": null,
+  "technology": null,
+  "requires_active": null,
+  "requires_esl": null,
+  "polarity": null,
+  "device": null,
+  "dbu_um": null,
+  "layers": {
+    "G": null,
+    "SD": null,
+    "U": null,
+    "VG": null,
+    "VS": null,
+    "FV": null
+  },
+  "stack": {
+    "pad_mode": null,
+    "open_fv": null,
+    "links": {
+      "VG": null,
+      "VS": null
+    },
+    "fv_is_opening": null
+  },
+  "etch": {
+    "sd_inset_nom_um": null,
+    "edge_recession_um": {
+      "SD": null,
+      "G": null,
+      "U": null
+    },
+    "edge_growth_um": {
+      "SD": null,
+      "G": null,
+      "U": null
+    },
+    "cut_growth_um": null,
+    "cut_recession_um": null,
+    "overlay_um": null
+  },
+  "rules": {
+    "min_cap_guard_um": null,
+    "min_width_um": {
+      "SD": null,
+      "G": null,
+      "U": null
+    },
+    "min_space_um": {
+      "SD": null,
+      "G": null,
+      "U": null
+    },
+    "min_gate_extension_um": null,
+    "min_gate_overlap_um": null,
+    "min_contact_depth_um": null,
+    "min_channel_um": null,
+    "min_cut_um": null,
+    "min_cut_space_um": null,
+    "min_enclosure_um": null,
+    "min_pad_opening_um": null,
+    "min_pad_space_um": null,
+    "edge_keepout_um": null
+  },
+  "geometry": {
+    "gate_extension_um": null,
+    "gate_overlap_um": null,
+    "gate_wire_um": null,
+    "signal_wire_um": null,
+    "return_wire_um": null,
+    "bus_offset_um": null,
+    "cut_um": null,
+    "landing_um": null,
+    "pad_um": null,
+    "opening_um": null,
+    "pad_approach_um": null,
+    "metal_tooth_um": null,
+    "gate_end_clear_um": null,
+    "max_finger_um": null
+  },
+  "test": {
+    "Wf_um": null,
+    "one_L_um": null,
+    "one_nf": null,
+    "tlm_L_um": null,
+    "repeats": null,
+    "cap_overlap_um": null,
+    "cap_guard_um": null,
+    "cap_density_fF_um2": null,
+    "cc_pitch_um": null
+  },
+  "die": {
+    "width_um": null,
+    "height_um": null,
+    "gap_um": null
+  }
+}

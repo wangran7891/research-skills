@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="963" viewBox="0 0 1380 963">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="45.000" y="55.000" font-size="33" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">OTFT   /   Shared source and drain teeth</text>
+<text x="45.000" y="87.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#526673" font-weight="400">Independent GDS readback   ·   One device, one gate net   ·   All dimensions in µm</text>
+<text x="1335.000" y="51.000" font-size="19" font-family="Arial, sans-serif" text-anchor="end" fill="#99492a" font-weight="700">DEMO_ONLY  /  NOFAB</text>
+<path d="M315.206 842.000 L315.206 344.334 L419.787 344.334 L419.787 299.857 L413.777 299.857 L413.777 273.411 L440.223 273.411 L440.223 299.857 L434.213 299.857 L434.213 344.334 L538.794 344.334 L538.794 842.000 Z M329.631 827.575 L524.369 827.575 L524.369 787.906 L329.631 787.906 Z M329.631 751.843 L524.369 751.843 L524.369 737.418 L329.631 737.418 Z M329.631 701.355 L524.369 701.355 L524.369 686.930 L329.631 686.930 Z M329.631 650.868 L524.369 650.868 L524.369 636.443 L329.631 636.443 Z M329.631 600.380 L524.369 600.380 L524.369 585.955 L329.631 585.955 Z M329.631 549.892 L524.369 549.892 L524.369 535.467 L329.631 535.467 Z M329.631 499.404 L524.369 499.404 L524.369 484.979 L329.631 484.979 Z M329.631 448.916 L524.369 448.916 L524.369 434.491 L329.631 434.491 Z M329.631 398.429 L524.369 398.429 L524.369 358.760 L329.631 358.760 Z " fill="#326dab" fill-opacity="0.78" stroke="#326dab" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M274.334 810.746 L274.334 603.986 L240.676 603.986 L240.676 606.390 L214.230 606.390 L214.230 579.944 L240.676 579.944 L240.676 582.348 L274.334 582.348 L274.334 375.589 L514.753 375.589 L514.753 406.843 L295.972 406.843 L295.972 476.564 L514.753 476.564 L514.753 507.819 L295.972 507.819 L295.972 577.540 L514.753 577.540 L514.753 608.794 L295.972 608.794 L295.972 678.516 L514.753 678.516 L514.753 709.770 L295.972 709.770 L295.972 779.491 L514.753 779.491 L514.753 810.746 Z " fill="#da8123" fill-opacity="0.8" stroke="#da8123" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M558.028 810.746 L558.028 760.258 L339.247 760.258 L339.247 729.003 L558.028 729.003 L558.028 659.282 L339.247 659.282 L339.247 628.028 L558.028 628.028 L558.028 558.307 L339.247 558.307 L339.247 527.052 L558.028 527.052 L558.028 457.331 L339.247 457.331 L339.247 426.077 L558.028 426.077 L558.028 375.589 L579.666 375.589 L579.666 582.348 L613.324 582.348 L613.324 579.944 L639.770 579.944 L639.770 606.390 L613.324 606.390 L613.324 603.986 L579.666 603.986 L579.666 810.746 Z " fill="#da8123" fill-opacity="0.8" stroke="#da8123" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M92.819 646.059 L92.819 540.275 L198.603 540.275 L198.603 582.348 L214.230 582.348 L214.230 579.944 L240.676 579.944 L240.676 606.390 L214.230 606.390 L214.230 603.986 L198.603 603.986 L198.603 646.059 Z " fill="#218470" fill-opacity="0.95" stroke="#218470" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M655.397 646.059 L655.397 603.986 L639.770 603.986 L639.770 606.390 L613.324 606.390 L613.324 579.944 L639.770 579.944 L639.770 582.348 L655.397 582.348 L655.397 540.275 L761.181 540.275 L761.181 646.059 Z " fill="#218470" fill-opacity="0.95" stroke="#218470" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M413.777 299.857 L413.777 273.411 L418.585 273.411 L418.585 257.784 L374.108 257.784 L374.108 152.000 L479.892 152.000 L479.892 257.784 L435.415 257.784 L435.415 273.411 L440.223 273.411 L440.223 299.857 Z " fill="#218470" fill-opacity="0.95" stroke="#218470" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M422.192 291.443 L422.192 281.826 L431.808 281.826 L431.808 291.443 Z " fill="#13192e" fill-opacity="0.95" stroke="#13192e" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M222.645 597.976 L222.645 588.359 L232.261 588.359 L232.261 597.976 Z " fill="#603bb0" fill-opacity="0.95" stroke="#603bb0" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M621.739 597.976 L621.739 588.359 L631.355 588.359 L631.355 597.976 Z " fill="#603bb0" fill-opacity="0.95" stroke="#603bb0" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M107.244 631.634 L107.244 554.700 L184.178 554.700 L184.178 631.634 Z " fill="#ffffff" fill-opacity="0.68" stroke="#1c6256" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M669.822 631.634 L669.822 554.700 L746.756 554.700 L746.756 631.634 Z " fill="#ffffff" fill-opacity="0.68" stroke="#1c6256" stroke-width=".65" fill-rule="evenodd"/>
+<path d="M388.533 243.359 L388.533 166.425 L465.467 166.425 L465.467 243.359 Z " fill="#ffffff" fill-opacity="0.68" stroke="#1c6256" stroke-width=".65" fill-rule="evenodd"/>
+<text x="145.711" y="600.167" font-size="21" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<text x="708.289" y="600.167" font-size="21" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">S</text>
+<text x="427.000" y="211.892" font-size="21" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">G</text>
+<text x="427.000" y="396.216" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<text x="427.000" y="446.704" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">S</text>
+<text x="427.000" y="497.192" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<text x="427.000" y="547.679" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">S</text>
+<text x="427.000" y="598.167" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<text x="427.000" y="648.655" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">S</text>
+<text x="427.000" y="699.143" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<text x="427.000" y="749.631" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">S</text>
+<text x="427.000" y="800.118" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">D</text>
+<path d="M842.000 131.000 L842.000 875.000" stroke="#b7cbd5" stroke-width="1" fill="none"/>
+<text x="877.000" y="154.000" font-size="24" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">One channel</text>
+<text x="877.000" y="183.000" font-size="16" font-family="Arial, sans-serif" text-anchor="start" fill="#556e7c" font-weight="400">Plan view of two adjacent metal teeth</text>
+<text x="877.000" y="205.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#556e7c" font-weight="400">Dimension key   ·   not to scale</text>
+<rect x="960" y="302" width="294" height="64" fill="#5688bd" stroke="none" stroke-width="1"/>
+<rect x="876" y="266" width="362" height="52" fill="#e59a49" stroke="none" stroke-width="1"/>
+<rect x="976" y="350" width="359" height="52" fill="#e59a49" stroke="none" stroke-width="1"/>
+<text x="899.000" y="299.000" font-size="20" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">D</text>
+<text x="1294.000" y="383.000" font-size="20" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">S</text>
+<text x="1106.000" y="340.000" font-size="17" font-family="Arial, sans-serif" text-anchor="middle" fill="white" font-weight="700">G</text>
+<path d="M976.000 244.000 L976.000 352.000" stroke="#173a4b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M976.000 240.000 L976.000 258.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<path d="M1238.000 244.000 L1238.000 268.000" stroke="#173a4b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M1238.000 240.000 L1238.000 258.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<path d="M976.000 249.000 L1238.000 249.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<text x="1107.000" y="240.000" font-size="17" font-family="Arial, sans-serif" text-anchor="middle" fill="#152f43" font-weight="700">W drawn</text>
+<path d="M1264.000 318.000 L1264.000 350.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<path d="M1238.000 318.000 L1271.000 318.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<path d="M1238.000 350.000 L1271.000 350.000" stroke="#152f43" stroke-width="1.2" fill="none"/>
+<text x="1276.000" y="341.000" font-size="18" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">L</text>
+<text x="877.000" y="464.000" font-size="23" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">Measured from masks</text>
+<text x="878.000" y="504.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Channels  /  teeth  /  shared</text>
+<text x="1335.000" y="504.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">8  /  9  /  7</text>
+<path d="M877.000 516.000 L1335.000 516.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="543.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Order, top to bottom</text>
+<text x="1335.000" y="543.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">DSDSDSDSD</text>
+<path d="M877.000 555.000 L1335.000 555.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="582.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Drawn W  /  L</text>
+<text x="1335.000" y="582.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">146  /  16</text>
+<path d="M877.000 594.000 L1335.000 594.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="621.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Nominal W per gap  /  L</text>
+<text x="1335.000" y="621.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">144  /  18</text>
+<path d="M877.000 633.000 L1335.000 633.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="660.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Total nominal W</text>
+<text x="1335.000" y="660.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">1152</text>
+<path d="M877.000 672.000 L1335.000 672.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="699.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">L bounds</text>
+<text x="1335.000" y="699.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">15 – 18.8</text>
+<path d="M877.000 711.000 L1335.000 711.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="738.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Gate overlap at gaps</text>
+<text x="1335.000" y="738.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">16352 µm²</text>
+<path d="M877.000 750.000 L1335.000 750.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="878.000" y="777.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#4c6274" font-weight="400">Other gate overlap</text>
+<text x="1335.000" y="777.000" font-size="16" font-family="Arial, sans-serif" text-anchor="end" fill="#152f43" font-weight="700">3704 µm²</text>
+<path d="M877.000 789.000 L1335.000 789.000" stroke="#d0dfe6" stroke-width="0.85" fill="none"/>
+<text x="877.000" y="840.000" font-size="17" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="700">Each interior tooth serves two channels.</text>
+<text x="877.000" y="865.000" font-size="16" font-family="Arial, sans-serif" text-anchor="start" fill="#526673" font-weight="400">Geometric overlap does not measure capacitance.</text>
+<rect x="45" y="910" width="20" height="16" fill="#326dab" stroke="#406267" stroke-width="0.6"/>
+<text x="73.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">G</text>
+<rect x="166" y="910" width="20" height="16" fill="#da8123" stroke="#406267" stroke-width="0.6"/>
+<text x="194.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">SD</text>
+<rect x="287" y="910" width="20" height="16" fill="#218470" stroke="#406267" stroke-width="0.6"/>
+<text x="315.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">U</text>
+<rect x="408" y="910" width="20" height="16" fill="#13192e" stroke="#406267" stroke-width="0.6"/>
+<text x="436.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">VG</text>
+<rect x="529" y="910" width="20" height="16" fill="#603bb0" stroke="#406267" stroke-width="0.6"/>
+<text x="557.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">VS</text>
+<rect x="650" y="910" width="20" height="16" fill="#ffffff" stroke="#406267" stroke-width="0.6"/>
+<text x="678.000" y="924.000" font-size="15" font-family="Arial, sans-serif" text-anchor="start" fill="#152f43" font-weight="400">FV</text>
+<text x="1335.000" y="925.000" font-size="15" font-family="Arial, sans-serif" text-anchor="end" fill="#526673" font-weight="400">False colors and text are for inspection only.</text>
+</svg>

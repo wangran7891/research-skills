@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "mode": "DEMO_ONLY",
+  "reference": "invented teaching geometry",
+  "polarity": "p",
+  "device": "interdigitated_sd_gap",
+  "dbu_um": 0.01,
+  "layers": {
+    "G": [
+      31,
+      2
+    ],
+    "SD": [
+      43,
+      1
+    ],
+    "U": [
+      57,
+      3
+    ],
+    "VG": [
+      61,
+      1
+    ],
+    "VS": [
+      62,
+      1
+    ],
+    "FV": [
+      74,
+      1
+    ]
+  },
+  "stack": {
+    "pad_mode": "upper",
+    "open_fv": true,
+    "links": {
+      "VG": [
+        "G",
+        "U"
+      ],
+      "VS": [
+        "SD",
+        "U"
+      ]
+    },
+    "fv_is_opening": true
+  },
+  "etch": {
+    "sd_inset_nom_um": 1,
+    "edge_recession_um": {
+      "SD": 1.4,
+      "G": 1,
+      "U": 1
+    },
+    "edge_growth_um": {
+      "SD": 0.5,
+      "G": 0.5,
+      "U": 0.5
+    },
+    "cut_growth_um": 0.5,
+    "cut_recession_um": 0.5,
+    "overlay_um": 1
+  },
+  "rules": {
+    "min_width_um": {
+      "SD": 6,
+      "G": 6,
+      "U": 6
+    },
+    "min_space_um": {
+      "SD": 5,
+      "G": 5,
+      "U": 5
+    },
+    "min_gate_extension_um": 2,
+    "min_gate_overlap_um": 2,
+    "min_contact_depth_um": 10,
+    "min_channel_um": 5,
+    "min_cut_um": 5,
+    "min_cut_space_um": 5,
+    "min_enclosure_um": 2,
+    "min_pad_opening_um": 50,
+    "min_pad_space_um": 14,
+    "edge_keepout_um": 100
+  },
+  "geometry": {
+    "gate_extension_um": 8,
+    "gate_overlap_um": 7,
+    "gate_wire_um": 12,
+    "signal_wire_um": 14,
+    "return_wire_um": 18,
+    "bus_offset_um": 16,
+    "cut_um": 8,
+    "landing_um": 22,
+    "pad_um": 88,
+    "opening_um": 64,
+    "pad_approach_um": 24,
+    "metal_tooth_um": 26,
+    "gate_end_clear_um": 14,
+    "max_finger_um": 144
+  },
+  "test": {
+    "Wf_um": 144,
+    "one_L_um": 18,
+    "one_nf": 8,
+    "tlm_L_um": [
+      9,
+      12,
+      16,
+      21,
+      26,
+      32,
+      41,
+      55,
+      72
+    ],
+    "repeats": 1,
+    "cap_overlap_um": [
+      120,
+      100
+    ],
+    "cap_guard_um": 16,
+    "cap_density_fF_um2": 0.24,
+    "cc_pitch_um": 166
+  },
+  "die": {
+    "width_um": 3600,
+    "height_um": 2480,
+    "gap_um": 100
+  }
+}

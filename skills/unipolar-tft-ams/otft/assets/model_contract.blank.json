@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "state": "UNBOUND",
+  "simulation_authorized": false,
+  "release": "NOFAB",
+  "binding": {
+    "technology_id": null,
+    "source_sha256": null,
+    "approved_adapter_id": null,
+    "simulator_and_version": null,
+    "pin_order": ["D","G","S"],
+    "wrapper": "PUNIT",
+    "parameters": ["WF","L","NF"],
+    "dimensions_at_boundary": "effective_meters",
+    "NF_meaning": "number of parallel gaps in one interdigitated device",
+    "capacitance_includes_overlap": null,
+    "contact_basis": null,
+    "contact_RcW_pair_or_single": null,
+    "shared_teeth_verified": null
+  },
+  "valid_intervals": {
+    "Wf_um": null,
+    "L_um": null,
+    "NF": null,
+    "VSG_V": null,
+    "VSD_V": null,
+    "temperature_C": null,
+    "frequency_Hz": null,
+    "ID_A": null,
+    "off_current_floor_A": null
+  },
+  "independent_checks": {
+    "bias_and_derivatives": null,
+    "terminal_capacitance": null,
+    "contact_deembedding": null,
+    "small_signal_and_startup": null,
+    "statistics": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "UNCONFIGURED",
+  "run": false,
+  "meaning": "PLAN ONLY",
+  "pvt": {
+    "supply_factors": [],
+    "temp_C": [],
+    "corners": [],
+    "input_cm_V": [],
+    "calibrated": false
+  },
+  "mc": {
+    "calibrated": false,
+    "global": {
+      "dVt_V_sigma": null,
+      "relative_width_sigma": null
+    },
+    "local": {
+      "dVt_V_sigma_at_unit": null,
+      "unit_area_um2": null,
+      "relative_L_sigma_at_unit": null
+    },
+    "reference": null,
+    "correlation_model": null,
+    "distribution": null,
+    "clip_sigma": null,
+    "bias": null,
+    "seeds": {
+      "screen": null,
+      "holdout": null
+    },
+    "sample_counts": []
+  },
+  "checks": {
+    "compare_untrimmed_first": true,
+    "noise": null,
+    "closed_loop": null,
+    "regions": null,
+    "mismatch_yield": false
+  }
+}

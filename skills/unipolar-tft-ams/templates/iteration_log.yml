@@ -1,0 +1,25 @@
+# System-Aware Iteration Log
+# Append one entry BEFORE launching any multi-corner PVT or Monte Carlo batch.
+
+iterations:
+  - id: "iter-001"
+    date: "YYYY-MM-DD"
+    scope: "<subcircuit or top-level block>"
+    hypothesis: "<Physics rationale backed by gm/ID-Rc LUT or hand calculation>"
+    changes:
+      - "<parameter or topology edit 1>"
+      - "<parameter or topology edit 2>"
+    pre_sim_gates:
+      static_audit_status: "PENDING"    # Must be PASS before Spectre batch
+      dc_op_3corner_sat_min_mv: null    # Must be > 0 mV across SS/FF/LH
+      single_slot_ss_probe: "PENDING"   # Check ialz_min, az_residual, seed gain
+    global_delta_impact:
+      timing_slot_us: "<e.g., 450 -> 220 (-51%)>"
+      power_3rail_uw: "<e.g., 1860 -> 890 (-52%)>"
+      accuracy_margin_lsb: "<e.g., latch seed >= 4.2x budget>"
+      knob_window_v: "<e.g., shared VTUNE window unchanged at 0.50 V>"
+      interface_contract: "<e.g., CM 2.70-3.42 V, kickback <= 0.12 V>"
+      area_cap_delta: "<e.g., comp cap 59.4 -> 45.0 pF>"
+    cross_block_veto_check: "PASS"      # PASS | VETO (do not run batch if VETO)
+    outcome: "<Verified summary after run>"
+    lesson_learned: "<Add to antipatterns or keep in baseline>"

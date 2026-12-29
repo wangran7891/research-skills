@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "mode": "DEMO_ONLY",
+  "run": false,
+  "meaning": "ILLUSTRATIVE SCENARIOS ONLY",
+  "pvt": {
+    "supply_factors": [
+      0.94,
+      1,
+      1.06
+    ],
+    "temp_C": [
+      15,
+      25,
+      50
+    ],
+    "corners": [
+      "nominal",
+      "user_slow",
+      "user_fast"
+    ],
+    "input_cm_V": [
+      2.3,
+      2.4,
+      2.5
+    ],
+    "calibrated": false
+  },
+  "mc": {
+    "calibrated": false,
+    "global": {
+      "dVt_V_sigma": 0.025,
+      "relative_width_sigma": 0.012
+    },
+    "local": {
+      "dVt_V_sigma_at_unit": 0.015,
+      "unit_area_um2": 1728,
+      "relative_L_sigma_at_unit": 0.01
+    },
+    "reference": "one draw per whole sample; one independent draw per physical unit; common signed Vt convention",
+    "correlation_model": "independent unless declared",
+    "distribution": "normal_truncated",
+    "clip_sigma": 3,
+    "bias": "fixed",
+    "seeds": {
+      "screen": 7091,
+      "holdout": 8401
+    },
+    "sample_counts": [
+      12,
+      24
+    ]
+  },
+  "checks": {
+    "compare_untrimmed_first": true,
+    "noise": "unsupported",
+    "closed_loop": "no feedback loop in teaching DUT",
+    "regions": "external plateau evidence only",
+    "mismatch_yield": false
+  }
+}
