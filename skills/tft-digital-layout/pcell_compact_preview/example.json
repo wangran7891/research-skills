@@ -1,0 +1,1 @@
+{"kind":"facing","name":"FRESH_COMPACT","left":{"kind":"inv","name":"L","Wpull":20,"Wload":8,"height":168,"tracks":[24,40,56]},"right":{"kind":"nand","name":"R","Wbottom":12,"Wtop":28,"Wload":4,"height":168,"tracks":[24,40,56]}}

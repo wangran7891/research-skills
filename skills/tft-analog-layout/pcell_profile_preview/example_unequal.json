@@ -1,0 +1,39 @@
+{
+  "kind": "series",
+  "name": "FRESH_SERIES",
+  "devices": [
+    {
+      "name": "M1",
+      "D": "X",
+      "G": "A",
+      "S": "IN",
+      "W_drawn": 12,
+      "NF": 1
+    },
+    {
+      "name": "M2",
+      "D": "Y",
+      "G": "B",
+      "S": "X",
+      "W_drawn": 6,
+      "NF": 1
+    },
+    {
+      "name": "M3",
+      "D": "OUT",
+      "G": "C",
+      "S": "Y",
+      "W_drawn": 18,
+      "NF": 1
+    }
+  ],
+  "sd_nets": [
+    "IN",
+    "X",
+    "Y",
+    "OUT"
+  ],
+  "finished_target": {
+    "status": "not supplied; no inferred mapping"
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "name": "BOUND40_NF64",
+  "devices": [
+    {
+      "name": "K0_D0_0",
+      "D": "K0N0",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D0_1",
+      "D": "R1",
+      "S": "K0N0",
+      "G": "K0OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D1_0",
+      "D": "K0N1",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D1_1",
+      "D": "R1",
+      "S": "K0N1",
+      "G": "K0OUT_GATE",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D2_0",
+      "D": "K0N2",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D2_1",
+      "D": "R1",
+      "S": "K0N2",
+      "G": "K0OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K0_D3_0",
+      "D": "K0N3",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K0_D3_1",
+      "D": "R1",
+      "S": "K0N3",
+      "G": "K0OUT_GATE",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K0_D4_0",
+      "D": "K0N4",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K0_D4_1",
+      "D": "R1",
+      "S": "K0N4",
+      "G": "K0OUT_GATE",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K1_D0_0",
+      "D": "K1N0",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D0_1",
+      "D": "R1",
+      "S": "K1N0",
+      "G": "K1OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D1_0",
+      "D": "K1N1",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D1_1",
+      "D": "R1",
+      "S": "K1N1",
+      "G": "K1OUT_GATE",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D2_0",
+      "D": "K1N2",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D2_1",
+      "D": "R1",
+      "S": "K1N2",
+      "G": "K1OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K1_D3_0",
+      "D": "K1N3",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K1_D3_1",
+      "D": "R1",
+      "S": "K1N3",
+      "G": "K1OUT_GATE",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K1_D4_0",
+      "D": "K1N4",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K1_D4_1",
+      "D": "R1",
+      "S": "K1N4",
+      "G": "K1OUT_GATE",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K2_D0_0",
+      "D": "K2N0",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D0_1",
+      "D": "R1",
+      "S": "K2N0",
+      "G": "K2OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D1_0",
+      "D": "K2N1",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D1_1",
+      "D": "R1",
+      "S": "K2N1",
+      "G": "K2OUT_GATE",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D2_0",
+      "D": "K2N2",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D2_1",
+      "D": "R1",
+      "S": "K2N2",
+      "G": "K2OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K2_D3_0",
+      "D": "K2N3",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K2_D3_1",
+      "D": "R1",
+      "S": "K2N3",
+      "G": "K2OUT_GATE",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K2_D4_0",
+      "D": "K2N4",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K2_D4_1",
+      "D": "R1",
+      "S": "K2N4",
+      "G": "K2OUT_GATE",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K3_D0_0",
+      "D": "K3N0",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D0_1",
+      "D": "R1",
+      "S": "K3N0",
+      "G": "K3OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D1_0",
+      "D": "K3N1",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D1_1",
+      "D": "R1",
+      "S": "K3N1",
+      "G": "K3OUT_GATE",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D2_0",
+      "D": "K3N2",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D2_1",
+      "D": "R1",
+      "S": "K3N2",
+      "G": "K3OUT_GATE",
+      "W_drawn": 24,
+      "L_drawn": 4,
+      "NF": 2
+    },
+    {
+      "name": "K3_D3_0",
+      "D": "K3N3",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K3_D3_1",
+      "D": "R1",
+      "S": "K3N3",
+      "G": "K3OUT_GATE",
+      "W_drawn": 8,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K3_D4_0",
+      "D": "K3N4",
+      "S": "R0",
+      "G": "COMMON_IN",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "K3_D4_1",
+      "D": "R1",
+      "S": "K3N4",
+      "G": "K3OUT_GATE",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "K0",
+      "devices": [
+        "K0_D0_0",
+        "K0_D0_1",
+        "K0_D1_0",
+        "K0_D1_1",
+        "K0_D2_0",
+        "K0_D2_1",
+        "K0_D3_0",
+        "K0_D3_1",
+        "K0_D4_0",
+        "K0_D4_1"
+      ],
+      "root": "R0",
+      "orientation": "up"
+    },
+    {
+      "id": "K1",
+      "devices": [
+        "K1_D0_0",
+        "K1_D0_1",
+        "K1_D1_0",
+        "K1_D1_1",
+        "K1_D2_0",
+        "K1_D2_1",
+        "K1_D3_0",
+        "K1_D3_1",
+        "K1_D4_0",
+        "K1_D4_1"
+      ],
+      "root": "R0",
+      "orientation": "down"
+    },
+    {
+      "id": "K2",
+      "devices": [
+        "K2_D0_0",
+        "K2_D0_1",
+        "K2_D1_0",
+        "K2_D1_1",
+        "K2_D2_0",
+        "K2_D2_1",
+        "K2_D3_0",
+        "K2_D3_1",
+        "K2_D4_0",
+        "K2_D4_1"
+      ],
+      "root": "R0",
+      "orientation": "up"
+    },
+    {
+      "id": "K3",
+      "devices": [
+        "K3_D0_0",
+        "K3_D0_1",
+        "K3_D1_0",
+        "K3_D1_1",
+        "K3_D2_0",
+        "K3_D2_1",
+        "K3_D3_0",
+        "K3_D3_1",
+        "K3_D4_0",
+        "K3_D4_1"
+      ],
+      "root": "R0",
+      "orientation": "down"
+    }
+  ],
+  "ports": [
+    "COMMON_IN",
+    "K0OUT_GATE",
+    "K1OUT_GATE",
+    "K2OUT_GATE",
+    "K3OUT_GATE",
+    "R0",
+    "R1"
+  ]
+}

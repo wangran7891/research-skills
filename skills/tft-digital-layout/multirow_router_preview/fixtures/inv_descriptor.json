@@ -1,0 +1,75 @@
+{
+  "footprint": [
+    0,
+    0,
+    60,
+    144
+  ],
+  "ports": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    }
+  ],
+  "rail_roles": {
+    "VSS": "VSS",
+    "VLOGIC": "VLOGIC",
+    "VTUNE": "VTUNE"
+  }
+}

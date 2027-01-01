@@ -1,0 +1,78 @@
+{
+  "name": "THREE_RAIL_COMPAT",
+  "profile": "neutral_profile.json",
+  "tiles": [
+    {
+      "id": "T0",
+      "gds": "tiles3/INV_TILE.gds",
+      "contract": "tiles3/INV_TILE.tile.json",
+      "nets": {
+        "A": "IN0",
+        "Y": "N1",
+        "VSS": "P0",
+        "VLOGIC": "P1",
+        "VTUNE": "P2"
+      }
+    },
+    {
+      "id": "T1",
+      "gds": "tiles3/NAND_TILE.gds",
+      "contract": "tiles3/NAND_TILE.tile.json",
+      "nets": {
+        "A": "N1",
+        "B": "IN1",
+        "Y": "N2",
+        "VSS": "P0",
+        "VLOGIC": "P1",
+        "VTUNE": "P2"
+      }
+    },
+    {
+      "id": "T2",
+      "gds": "tiles3/INV_TILE.gds",
+      "contract": "tiles3/INV_TILE.tile.json",
+      "nets": {
+        "A": "N2",
+        "Y": "N3",
+        "VSS": "P0",
+        "VLOGIC": "P1",
+        "VTUNE": "P2"
+      }
+    },
+    {
+      "id": "T3",
+      "gds": "tiles3/NAND_TILE.gds",
+      "contract": "tiles3/NAND_TILE.tile.json",
+      "nets": {
+        "A": "N3",
+        "B": "N1",
+        "Y": "OUT",
+        "VSS": "P0",
+        "VLOGIC": "P1",
+        "VTUNE": "P2"
+      }
+    }
+  ],
+  "ports": [
+    "IN0",
+    "IN1",
+    "OUT",
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "row_counts": [
+    1,
+    2
+  ],
+  "route_budget": {
+    "side_margin_tracks": 5,
+    "corridor_tracks": 4
+  },
+  "rail_ids": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "facing_rail": "P0"
+}

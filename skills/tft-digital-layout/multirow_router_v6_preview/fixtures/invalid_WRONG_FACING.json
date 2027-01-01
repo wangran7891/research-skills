@@ -1,0 +1,91 @@
+{
+  "name": "TWO_RAIL_SIX",
+  "profile": "neutral_profile.json",
+  "tiles": [
+    {
+      "id": "T0",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "IN0",
+        "Y": "N1",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T1",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N1",
+        "B": "IN1",
+        "Y": "N2",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T2",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N2",
+        "Y": "N3",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T3",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N3",
+        "B": "N1",
+        "Y": "N4",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T4",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N4",
+        "Y": "N5",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T5",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N5",
+        "B": "N2",
+        "Y": "OUT",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    }
+  ],
+  "ports": [
+    "IN0",
+    "IN1",
+    "OUT",
+    "S0",
+    "S1"
+  ],
+  "rail_ids": [
+    "S0",
+    "S1"
+  ],
+  "facing_rail": "S1",
+  "route_budget": {
+    "side_margin_tracks": 6,
+    "corridor_tracks": 6
+  }
+}

@@ -1,0 +1,964 @@
+{
+  "name": "TWO_NAND",
+  "kind": "neutral_two_rail_source",
+  "status": "REVIEW_NOFAB",
+  "profile": {
+    "stack": "SD_G_U_CUT_no_active_no_ESL",
+    "layers": {
+      "SD": [
+        1,
+        0
+      ],
+      "G": [
+        2,
+        0
+      ],
+      "U": [
+        3,
+        0
+      ],
+      "CUT": [
+        4,
+        0
+      ]
+    },
+    "axes": {
+      "channel": "Y",
+      "rail": "X"
+    },
+    "units": "integer_um",
+    "dimensions": "drawn_only",
+    "name": "neutral_L4",
+    "classification": "SYNTHETIC_NEUTRAL",
+    "rules": {
+      "L": 4,
+      "W_grid": 4,
+      "Wf_max": 32,
+      "metal_width": 4,
+      "metal_space": 4,
+      "gate_overlap_min": 2,
+      "via_size": 2,
+      "via_space": 2,
+      "via_enclosure": 2,
+      "via_other_clear": 4,
+      "via_channel_clear": 4,
+      "channel_clear_strict": false,
+      "min_cuts": 2
+    }
+  },
+  "budgets": {
+    "gate_overlap": 2,
+    "electrode_thickness": 28,
+    "via_landing_short": 6,
+    "via_landing_long": 10,
+    "side_bus_width": 4,
+    "side_bus_spacing": 4,
+    "access_clearance": 4
+  },
+  "dimensions": {
+    "drawn_only": true,
+    "finished_target_metadata": null,
+    "etched_dimensions": "UNKNOWN_NO_TRANSFORM"
+  },
+  "gds_dbu_um": 0.001,
+  "devices": [
+    {
+      "name": "P0",
+      "D": "X",
+      "G": "B",
+      "S": "RA",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P1",
+      "D": "Y",
+      "G": "A",
+      "S": "X",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "LOAD",
+      "D": "Y",
+      "G": "Y",
+      "S": "RB",
+      "W_drawn": 4,
+      "L_drawn": 4,
+      "NF": 1
+    }
+  ],
+  "channels": [
+    {
+      "device": "P0",
+      "D": "X",
+      "G": "B",
+      "S": "RA",
+      "axis": "Y",
+      "box": [
+        24,
+        56,
+        40,
+        60
+      ],
+      "lower": "RA",
+      "upper": "X"
+    },
+    {
+      "device": "P1",
+      "D": "Y",
+      "G": "A",
+      "S": "X",
+      "axis": "Y",
+      "box": [
+        24,
+        76,
+        40,
+        80
+      ],
+      "lower": "X",
+      "upper": "Y"
+    },
+    {
+      "device": "LOAD",
+      "D": "Y",
+      "G": "Y",
+      "S": "RB",
+      "axis": "Y",
+      "box": [
+        30,
+        96,
+        34,
+        100
+      ],
+      "lower": "Y",
+      "upper": "RB"
+    }
+  ],
+  "anchors": [
+    {
+      "net": "RA",
+      "layer": "SD",
+      "point": [
+        32,
+        48
+      ],
+      "role": "local_electrode"
+    },
+    {
+      "net": "RA",
+      "layer": "SD",
+      "point": [
+        32,
+        48
+      ],
+      "role": "local_probe"
+    },
+    {
+      "net": "X",
+      "layer": "SD",
+      "point": [
+        32,
+        68
+      ],
+      "role": "local_electrode"
+    },
+    {
+      "net": "X",
+      "layer": "SD",
+      "point": [
+        32,
+        68
+      ],
+      "role": "local_probe"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        32,
+        88
+      ],
+      "role": "local_electrode"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        32,
+        88
+      ],
+      "role": "local_probe"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "point": [
+        32,
+        108
+      ],
+      "role": "local_electrode"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "point": [
+        32,
+        108
+      ],
+      "role": "local_probe"
+    },
+    {
+      "net": "B",
+      "layer": "G",
+      "point": [
+        48,
+        58
+      ],
+      "role": "local_gate"
+    },
+    {
+      "net": "RA",
+      "layer": "SD",
+      "point": [
+        32,
+        55
+      ],
+      "role": "P0.lower"
+    },
+    {
+      "net": "X",
+      "layer": "SD",
+      "point": [
+        32,
+        60
+      ],
+      "role": "P0.upper"
+    },
+    {
+      "net": "B",
+      "layer": "G",
+      "point": [
+        32,
+        56
+      ],
+      "role": "P0.gate"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        48,
+        78
+      ],
+      "role": "local_gate"
+    },
+    {
+      "net": "X",
+      "layer": "SD",
+      "point": [
+        32,
+        75
+      ],
+      "role": "P1.lower"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        32,
+        80
+      ],
+      "role": "P1.upper"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        32,
+        76
+      ],
+      "role": "P1.gate"
+    },
+    {
+      "net": "Y",
+      "layer": "G",
+      "point": [
+        16,
+        98
+      ],
+      "role": "local_load_gate"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        32,
+        95
+      ],
+      "role": "LOAD.lower"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "point": [
+        32,
+        100
+      ],
+      "role": "LOAD.upper"
+    },
+    {
+      "net": "Y",
+      "layer": "G",
+      "point": [
+        32,
+        96
+      ],
+      "role": "LOAD.gate"
+    },
+    {
+      "net": "RA",
+      "layer": "SD",
+      "point": [
+        42,
+        4
+      ],
+      "role": "rail"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "point": [
+        42,
+        120
+      ],
+      "role": "rail"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        12,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "B",
+      "layer": "G",
+      "point": [
+        48,
+        58
+      ],
+      "role": "via_B"
+    },
+    {
+      "net": "B",
+      "layer": "U",
+      "point": [
+        48,
+        58
+      ],
+      "role": "via_U_B"
+    },
+    {
+      "net": "B",
+      "layer": "SD",
+      "point": [
+        60,
+        58
+      ],
+      "role": "via_B"
+    },
+    {
+      "net": "B",
+      "layer": "U",
+      "point": [
+        60,
+        58
+      ],
+      "role": "via_U_B"
+    },
+    {
+      "net": "B",
+      "layer": "SD",
+      "point": [
+        60,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        48,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        48,
+        78
+      ],
+      "role": "via_U_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        76,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        76,
+        78
+      ],
+      "role": "via_U_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        76,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "Y",
+      "layer": "G",
+      "point": [
+        16,
+        98
+      ],
+      "role": "via_Y"
+    },
+    {
+      "net": "Y",
+      "layer": "U",
+      "point": [
+        16,
+        98
+      ],
+      "role": "via_U_Y"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        12,
+        86
+      ],
+      "role": "via_Y"
+    },
+    {
+      "net": "Y",
+      "layer": "U",
+      "point": [
+        12,
+        86
+      ],
+      "role": "via_U_Y"
+    }
+  ],
+  "pins": [
+    {
+      "net": "RA",
+      "layer": "SD",
+      "box": [
+        24,
+        44,
+        40,
+        52
+      ],
+      "role": "local_probe",
+      "side": "internal",
+      "anchor": [
+        32,
+        48
+      ]
+    },
+    {
+      "net": "X",
+      "layer": "SD",
+      "box": [
+        24,
+        64,
+        40,
+        72
+      ],
+      "role": "local_probe",
+      "side": "internal",
+      "anchor": [
+        32,
+        68
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        30,
+        84,
+        34,
+        92
+      ],
+      "role": "local_probe",
+      "side": "internal",
+      "anchor": [
+        32,
+        88
+      ]
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "box": [
+        30,
+        104,
+        34,
+        112
+      ],
+      "role": "local_probe",
+      "side": "internal",
+      "anchor": [
+        32,
+        108
+      ]
+    },
+    {
+      "net": "B",
+      "layer": "G",
+      "box": [
+        43,
+        54,
+        53,
+        62
+      ],
+      "role": "local_gate",
+      "side": "internal",
+      "anchor": [
+        48,
+        58
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "box": [
+        43,
+        74,
+        53,
+        82
+      ],
+      "role": "local_gate",
+      "side": "internal",
+      "anchor": [
+        48,
+        78
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "G",
+      "box": [
+        11,
+        94,
+        21,
+        102
+      ],
+      "role": "local_load_gate",
+      "side": "internal",
+      "anchor": [
+        16,
+        98
+      ]
+    },
+    {
+      "net": "RA",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "role": "rail",
+      "side": "both",
+      "anchor": [
+        42,
+        4
+      ]
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        84,
+        124
+      ],
+      "role": "rail",
+      "side": "both",
+      "anchor": [
+        42,
+        120
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        12,
+        30
+      ]
+    },
+    {
+      "net": "B",
+      "layer": "SD",
+      "box": [
+        56,
+        12,
+        64,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        60,
+        30
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        72,
+        12,
+        80,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        76,
+        30
+      ]
+    }
+  ],
+  "links": [
+    {
+      "net": "B",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          45,
+          57,
+          47,
+          59
+        ],
+        [
+          49,
+          57,
+          51,
+          59
+        ]
+      ],
+      "lower_point": [
+        48,
+        58
+      ],
+      "upper_point": [
+        48,
+        58
+      ]
+    },
+    {
+      "net": "B",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          57,
+          57,
+          59,
+          59
+        ],
+        [
+          61,
+          57,
+          63,
+          59
+        ]
+      ],
+      "lower_point": [
+        60,
+        58
+      ],
+      "upper_point": [
+        60,
+        58
+      ]
+    },
+    {
+      "net": "A",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          45,
+          77,
+          47,
+          79
+        ],
+        [
+          49,
+          77,
+          51,
+          79
+        ]
+      ],
+      "lower_point": [
+        48,
+        78
+      ],
+      "upper_point": [
+        48,
+        78
+      ]
+    },
+    {
+      "net": "A",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          73,
+          77,
+          75,
+          79
+        ],
+        [
+          77,
+          77,
+          79,
+          79
+        ]
+      ],
+      "lower_point": [
+        76,
+        78
+      ],
+      "upper_point": [
+        76,
+        78
+      ]
+    },
+    {
+      "net": "Y",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          13,
+          97,
+          15,
+          99
+        ],
+        [
+          17,
+          97,
+          19,
+          99
+        ]
+      ],
+      "lower_point": [
+        16,
+        98
+      ],
+      "upper_point": [
+        16,
+        98
+      ]
+    },
+    {
+      "net": "Y",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          11,
+          83,
+          13,
+          85
+        ],
+        [
+          11,
+          87,
+          13,
+          89
+        ]
+      ],
+      "lower_point": [
+        12,
+        86
+      ],
+      "upper_point": [
+        12,
+        86
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": null,
+      "net": "X",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16
+    },
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": null,
+      "net": "Y",
+      "lower_channel": 1,
+      "upper_channel": 2,
+      "max_face_separation": 16
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": null,
+      "value": "Y"
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": null
+    },
+    {
+      "type": "explicit_rail_identities",
+      "hard": true,
+      "verified": null,
+      "rail_ids": [
+        "RA",
+        "RB"
+      ],
+      "facing_rail": "RA",
+      "boxes": {
+        "RA": [
+          0,
+          0,
+          84,
+          8
+        ],
+        "RB": [
+          0,
+          116,
+          84,
+          124
+        ]
+      },
+      "sign": 1
+    }
+  ],
+  "backend": "klayout",
+  "footprint": [
+    0,
+    0,
+    84,
+    124
+  ],
+  "ports": [
+    {
+      "net": "RA",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        84,
+        124
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    },
+    {
+      "net": "B",
+      "layer": "SD",
+      "box": [
+        56,
+        12,
+        64,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        72,
+        12,
+        80,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    }
+  ],
+  "rail_ids": [
+    "RA",
+    "RB"
+  ],
+  "facing_rail": "RA",
+  "function_claim": "explicit D=G diode-load connection graph only, no polarity/logic truth claim"
+}

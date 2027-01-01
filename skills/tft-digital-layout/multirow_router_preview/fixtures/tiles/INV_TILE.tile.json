@@ -1,0 +1,771 @@
+{
+  "name": "INV_TILE",
+  "kind": "normalized_verified_tile",
+  "status": "REVIEW_NOFAB",
+  "profile": {
+    "stack": "SD_G_U_CUT_no_active_no_ESL",
+    "layers": {
+      "SD": [
+        1,
+        0
+      ],
+      "G": [
+        2,
+        0
+      ],
+      "U": [
+        3,
+        0
+      ],
+      "CUT": [
+        4,
+        0
+      ]
+    },
+    "axes": {
+      "channel": "Y",
+      "rail": "X"
+    },
+    "units": "integer_um",
+    "dimensions": "drawn_only",
+    "name": "neutral_L4",
+    "classification": "SYNTHETIC_NEUTRAL",
+    "rules": {
+      "L": 4,
+      "W_grid": 4,
+      "Wf_max": 32,
+      "metal_width": 4,
+      "metal_space": 4,
+      "gate_overlap_min": 2,
+      "via_size": 2,
+      "via_space": 2,
+      "via_enclosure": 2,
+      "via_other_clear": 4,
+      "via_channel_clear": 4,
+      "channel_clear_strict": false,
+      "min_cuts": 2
+    }
+  },
+  "budgets": {
+    "gate_overlap": 2,
+    "electrode_thickness": 28,
+    "via_landing_short": 6,
+    "via_landing_long": 10,
+    "side_bus_width": 4,
+    "side_bus_spacing": 4,
+    "access_clearance": 4
+  },
+  "dimensions": {
+    "drawn_only": true,
+    "finished_target_metadata": null,
+    "etched_dimensions": "UNKNOWN_NO_TRANSFORM"
+  },
+  "gds_dbu_um": 0.001,
+  "devices": [
+    {
+      "name": "PD",
+      "D": "Y",
+      "G": "A",
+      "S": "VSS",
+      "NF": 1,
+      "W_drawn": 8,
+      "L_drawn": 4
+    },
+    {
+      "name": "LOAD",
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y",
+      "NF": 1,
+      "W_drawn": 4,
+      "L_drawn": 4
+    }
+  ],
+  "channels": [
+    {
+      "device": "PD",
+      "axis": "Y",
+      "box": [
+        24,
+        76,
+        32,
+        80
+      ],
+      "D": "Y",
+      "G": "A",
+      "S": "VSS",
+      "lower": "VSS",
+      "upper": "Y"
+    },
+    {
+      "device": "LOAD",
+      "axis": "Y",
+      "box": [
+        26,
+        96,
+        30,
+        100
+      ],
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y",
+      "lower": "Y",
+      "upper": "VLOGIC"
+    }
+  ],
+  "anchors": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        68
+      ],
+      "role": "electrode0"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        68
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        88
+      ],
+      "role": "electrode1"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        88
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        108
+      ],
+      "role": "electrode2"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        108
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        40,
+        78
+      ],
+      "role": "local_gate_contact"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        75
+      ],
+      "role": "PD.lower"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        80
+      ],
+      "role": "PD.upper"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        28,
+        76
+      ],
+      "role": "PD.G"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        40,
+        98
+      ],
+      "role": "local_gate_contact"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        95
+      ],
+      "role": "LOAD.lower"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        100
+      ],
+      "role": "LOAD.upper"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        28,
+        96
+      ],
+      "role": "LOAD.G"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        30,
+        4
+      ],
+      "role": "rail_VSS"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        30,
+        120
+      ],
+      "role": "rail_VLOGIC"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "point": [
+        30,
+        140
+      ],
+      "role": "rail_VTUNE"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        12,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        40,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        40,
+        78
+      ],
+      "role": "viaU_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        52,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        52,
+        78
+      ],
+      "role": "viaU_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        52,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        40,
+        98
+      ],
+      "role": "via_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "U",
+      "point": [
+        40,
+        98
+      ],
+      "role": "viaU_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "point": [
+        40,
+        140
+      ],
+      "role": "via_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "U",
+      "point": [
+        40,
+        140
+      ],
+      "role": "viaU_VTUNE"
+    }
+  ],
+  "links": [
+    {
+      "net": "A",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          77,
+          39,
+          79
+        ],
+        [
+          41,
+          77,
+          43,
+          79
+        ]
+      ],
+      "lower_point": [
+        40,
+        78
+      ],
+      "upper_point": [
+        40,
+        78
+      ]
+    },
+    {
+      "net": "A",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          49,
+          77,
+          51,
+          79
+        ],
+        [
+          53,
+          77,
+          55,
+          79
+        ]
+      ],
+      "lower_point": [
+        52,
+        78
+      ],
+      "upper_point": [
+        52,
+        78
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          97,
+          39,
+          99
+        ],
+        [
+          41,
+          97,
+          43,
+          99
+        ]
+      ],
+      "lower_point": [
+        40,
+        98
+      ],
+      "upper_point": [
+        40,
+        98
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          139,
+          39,
+          141
+        ],
+        [
+          41,
+          139,
+          43,
+          141
+        ]
+      ],
+      "lower_point": [
+        40,
+        140
+      ],
+      "upper_point": [
+        40,
+        140
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        24,
+        64,
+        32,
+        72
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        68
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        26,
+        84,
+        30,
+        92
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        88
+      ]
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        26,
+        104,
+        30,
+        112
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        108
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "box": [
+        35,
+        74,
+        45,
+        82
+      ],
+      "role": "local_gate_contact",
+      "side": "internal",
+      "anchor": [
+        40,
+        78
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "box": [
+        35,
+        94,
+        45,
+        102
+      ],
+      "role": "local_gate_contact",
+      "side": "internal",
+      "anchor": [
+        40,
+        98
+      ]
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "role": "rail_VSS",
+      "side": "both",
+      "anchor": [
+        30,
+        4
+      ]
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "role": "rail_VLOGIC",
+      "side": "both",
+      "anchor": [
+        30,
+        120
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ],
+      "role": "rail_VTUNE",
+      "side": "both",
+      "anchor": [
+        30,
+        140
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        12,
+        30
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        52,
+        30
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": null,
+      "net": "Y",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": null,
+      "value": "Y"
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": null
+    },
+    {
+      "type": "three_rail_roles",
+      "hard": true,
+      "verified": null,
+      "roles": {
+        "VSS": "VSS",
+        "VLOGIC": "VLOGIC",
+        "VTUNE": "VTUNE"
+      },
+      "boxes": {
+        "VSS": [
+          0,
+          0,
+          60,
+          8
+        ],
+        "VLOGIC": [
+          0,
+          116,
+          60,
+          124
+        ],
+        "VTUNE": [
+          0,
+          136,
+          60,
+          144
+        ]
+      },
+      "sign": 1,
+      "bounds": [
+        0,
+        0,
+        60,
+        144
+      ]
+    }
+  ],
+  "footprint": [
+    0,
+    0,
+    60,
+    144
+  ],
+  "rail_roles": {
+    "VSS": "VSS",
+    "VLOGIC": "VLOGIC",
+    "VTUNE": "VTUNE"
+  },
+  "ports": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "class_": "signal",
+      "direction": "bottom"
+    }
+  ],
+  "source_provenance": {
+    "gds_sha256": "87c9954b1c3aca18e0f2cc383112cfee8a80cbc252d85da551015b2fbb65e9c1",
+    "source_contract_sha256": "57f337fc31a9d16d707cb6abe1cba873ef48d6653074e41df5b5df32f392d19d",
+    "source_generator": "neutral compact.py V4",
+    "source_contract": "INV_TILE.json"
+  }
+}

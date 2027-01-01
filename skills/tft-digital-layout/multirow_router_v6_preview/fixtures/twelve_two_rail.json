@@ -1,0 +1,160 @@
+{
+  "name": "TWELVE_RAIL2",
+  "profile": "neutral_profile.json",
+  "tiles": [
+    {
+      "id": "Q00",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "IN",
+        "Y": "N1",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q01",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N1",
+        "Y": "N2",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    },
+    {
+      "id": "Q02",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N2",
+        "Y": "N3",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q03",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N3",
+        "Y": "N4",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    },
+    {
+      "id": "Q04",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N4",
+        "Y": "N5",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q05",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N5",
+        "Y": "N6",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    },
+    {
+      "id": "Q06",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N6",
+        "Y": "N7",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q07",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N7",
+        "Y": "N8",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    },
+    {
+      "id": "Q08",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N8",
+        "Y": "N9",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q09",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N9",
+        "Y": "N10",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    },
+    {
+      "id": "Q10",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "N10",
+        "Y": "N11",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "Q11",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N11",
+        "Y": "OUT",
+        "RA": "S0",
+        "RB": "S1",
+        "B": "ENABLE"
+      }
+    }
+  ],
+  "ports": [
+    "IN",
+    "ENABLE",
+    "OUT",
+    "S0",
+    "S1"
+  ],
+  "rail_ids": [
+    "S0",
+    "S1"
+  ],
+  "facing_rail": "S0",
+  "route_budget": {
+    "side_margin_tracks": 6,
+    "corridor_tracks": 18
+  }
+}

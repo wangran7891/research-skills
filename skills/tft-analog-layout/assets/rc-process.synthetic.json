@@ -1,0 +1,33 @@
+{
+  "mode": "SYNTHETIC",
+  "source": "Arbitrary examples for math and tests only; NOT a TFT process",
+  "sheet_R_ohm_sq": {
+    "SD": [
+      1,
+      2
+    ],
+    "U": [
+      0.5,
+      1
+    ]
+  },
+  "via_R_ohm": {
+    "SD-U": [
+      4,
+      6
+    ]
+  },
+  "coupling_coefficients": {
+    "G-SD": {
+      "source": "synthetic coefficients including edge proxy",
+      "area_fF_um2": [
+        0.05,
+        0.1
+      ],
+      "edge_fF_um": [
+        0.01,
+        0.02
+      ]
+    }
+  }
+}

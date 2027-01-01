@@ -1,0 +1,12 @@
+# Independent local SD electrode gate
+
+A net may be electrically connected via interconnect but still use many isolated source/drain electrodes. This is common in automatically drawn regular device arrays and does not meet compact analog or standard-cell placement quality. Declare sharing groups at schematic/topology planning time: for example, the series junction of consecutive transistors, parallel unit fingers of the same device, or a load/output junction where geometry permits. Do **not** require joining every same-name net on one SD conductor (mirror branches or separated domains may legitimately need isolation or crossover). When infeasible, compare a legal alternative and document the actual barrier and layout tradeoff, rather than weakening geometry rules.
+
+Use the optional KLayout-dependent checker, which reads saved GDS and merges only the declared SD layer. It maps frozen terminal points to physical SD components, flags mixed source-net components or missing/multiple hits, and reports whether each explicit sharing group occupies a single actual conductor. It does not discover TFTs, independently determine terminal net identity, infer gate shorts or verify all rules; use alongside independent device extraction, DRC, matching and visual review.
+
+Example contract (synthetic only; substitute actual project layer map, GDS, hash and terminal shapes/points):
+\n    {"gds":"cell.gds","cell":"DUT","sd_layer":[11,0],
+     "terminals":[{"id":"M1.S","role":"S","net":"N","point_um":[2,2]},
+                  {"id":"M2.D","role":"D","net":"N","point_um":[8,2]}],
+     "sharing_targets":[{"id":"series junction","terminals":["M1.S","M2.D"]}]}
+\nUse python scripts/audit_sd_locality.py contract.json --out locality.json. Specify sha256 for frozen input whenever possible. A nonzero exit means missing/wrong endpoint, cross-net sharing or unresolved local-sharing target; report HOLD for an unresolved target, not a fabrication failure. If topology has no feasible candidate, explicitly record no_sharing_targets_reason and independently justify why. Candidate point inside a polygon is only a locator and must be corroborated against the independent TFT D/G/S extraction. Do not generate a passing evidence ledger from intended geometry. For matched groups, examine real channel centers, proximity and local metal/contacts under the chosen strategy; a mirror image with distant reference/output devices remains a poor locality candidate.

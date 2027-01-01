@@ -1,0 +1,56 @@
+{
+  "name": "TWO_RAIL_MIXED",
+  "profile": "neutral_profile.json",
+  "tiles": [
+    {
+      "id": "T0",
+      "gds": "tiles2/TWO_INV.gds",
+      "contract": "tiles2/TWO_INV.json",
+      "nets": {
+        "A": "IN0",
+        "Y": "N1",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T1",
+      "gds": "tiles2/TWO_NAND.gds",
+      "contract": "tiles2/TWO_NAND.json",
+      "nets": {
+        "A": "N1",
+        "B": "IN1",
+        "Y": "N2",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    },
+    {
+      "id": "T2",
+      "gds": "tiles2/TWO_INV_TOP.gds",
+      "contract": "tiles2/TWO_INV_TOP.json",
+      "nets": {
+        "A": "N2",
+        "Y": "OUT",
+        "RA": "S0",
+        "RB": "S1"
+      }
+    }
+  ],
+  "ports": [
+    "IN0",
+    "IN1",
+    "OUT",
+    "S0",
+    "S1"
+  ],
+  "rail_ids": [
+    "S1",
+    "S0"
+  ],
+  "facing_rail": "S0",
+  "route_budget": {
+    "side_margin_tracks": 6,
+    "corridor_tracks": 6
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "P",
+    "devices": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "root": "R0",
+    "orientation": "up"
+  },
+  {
+    "id": "Q",
+    "devices": [
+      "Q0",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5"
+    ],
+    "root": "TOP_LITERAL",
+    "orientation": "down"
+  }
+]

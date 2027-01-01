@@ -1,0 +1,152 @@
+{
+  "name": "MIXED_STAGE12",
+  "devices": [
+    {
+      "name": "P0",
+      "D": "PX",
+      "G": "SHARED",
+      "S": "R0",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "P1",
+      "D": "PA",
+      "G": "PSPLIT",
+      "S": "PX",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "P2",
+      "D": "PB",
+      "G": "PSPLIT",
+      "S": "PX",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "P3",
+      "D": "PY",
+      "G": "PMERGE",
+      "S": "PA",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "P4",
+      "D": "PY",
+      "G": "PMERGE",
+      "S": "PB",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "P5",
+      "D": "R1",
+      "G": "PEND",
+      "S": "PY",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "Q0",
+      "D": "QX",
+      "G": "SHARED",
+      "S": "R0",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "Q1",
+      "D": "QA",
+      "G": "QSPLIT",
+      "S": "QX",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "Q2",
+      "D": "QB",
+      "G": "QSPLIT",
+      "S": "QX",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "Q3",
+      "D": "QY",
+      "G": "QMERGE",
+      "S": "QA",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "Q4",
+      "D": "QY",
+      "G": "QMERGE",
+      "S": "QB",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "Q5",
+      "D": "R1",
+      "G": "QEND",
+      "S": "QY",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "P",
+      "devices": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "root": "R0",
+      "orientation": "up"
+    },
+    {
+      "id": "Q",
+      "devices": [
+        "Q0",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "root": "R0",
+      "orientation": "down"
+    }
+  ],
+  "ports": [
+    "PEND",
+    "PMERGE",
+    "PSPLIT",
+    "QEND",
+    "QMERGE",
+    "QSPLIT",
+    "R0",
+    "R1",
+    "SHARED"
+  ]
+}

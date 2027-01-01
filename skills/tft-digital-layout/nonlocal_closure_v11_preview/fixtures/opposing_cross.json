@@ -1,0 +1,87 @@
+{
+  "name": "OPPOSING_CROSS",
+  "devices": [
+    {
+      "name": "a",
+      "D": "X",
+      "S": "RA",
+      "G": "Q",
+      "W_drawn": 12,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "b",
+      "D": "Y",
+      "S": "X",
+      "G": "E",
+      "W_drawn": 24,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "c",
+      "D": "Z",
+      "S": "Y",
+      "G": "RA",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "p",
+      "D": "Q",
+      "S": "RB",
+      "G": "Z",
+      "W_drawn": 20,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "q",
+      "D": "J",
+      "S": "Q",
+      "G": "V",
+      "W_drawn": 8,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "r",
+      "D": "K",
+      "S": "J",
+      "G": "X",
+      "W_drawn": 32,
+      "L_drawn": 9,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "A",
+      "devices": [
+        "a",
+        "b",
+        "c"
+      ],
+      "root": "RA",
+      "orientation": "up"
+    },
+    {
+      "id": "B",
+      "devices": [
+        "p",
+        "q",
+        "r"
+      ],
+      "root": "RB",
+      "orientation": "down"
+    }
+  ],
+  "ports": [
+    "RA",
+    "RB",
+    "E",
+    "V"
+  ]
+}

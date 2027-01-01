@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "backend": "native",
+  "errors": [],
+  "metrics": {
+    "channel_count": 3,
+    "observed_channels": [
+      {
+        "axis": "Y",
+        "box": [
+          24,
+          56,
+          40,
+          60
+        ],
+        "lower_component": [
+          "SD",
+          14
+        ],
+        "upper_component": [
+          "SD",
+          5
+        ],
+        "gate_component": [
+          "G",
+          6
+        ]
+      },
+      {
+        "axis": "Y",
+        "box": [
+          24,
+          76,
+          40,
+          80
+        ],
+        "lower_component": [
+          "SD",
+          5
+        ],
+        "upper_component": [
+          "SD",
+          18
+        ],
+        "gate_component": [
+          "G",
+          7
+        ]
+      },
+      {
+        "axis": "Y",
+        "box": [
+          30,
+          96,
+          34,
+          100
+        ],
+        "lower_component": [
+          "SD",
+          18
+        ],
+        "upper_component": [
+          "SD",
+          13
+        ],
+        "gate_component": [
+          "G",
+          8
+        ]
+      }
+    ],
+    "SD_components": 6,
+    "effective_cuts": 12,
+    "via_groups": 6,
+    "channel_only_spacing_exemptions": [],
+    "ordinary_spacing_failures": [],
+    "bbox": [
+      0,
+      0,
+      84,
+      124
+    ],
+    "drawn_dimensions": true,
+    "finished_dimensions": "UNKNOWN_NO_TRANSFORM"
+  },
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": true,
+      "net": "X",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16,
+      "evidence": {
+        "physical_component": [
+          "SD",
+          5
+        ],
+        "separation": 16
+      }
+    },
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": true,
+      "net": "Y",
+      "lower_channel": 1,
+      "upper_channel": 2,
+      "max_face_separation": 16,
+      "evidence": {
+        "physical_component": [
+          "SD",
+          18
+        ],
+        "separation": 16
+      }
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": true,
+      "value": "Y",
+      "evidence": null
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": true,
+      "evidence": null
+    },
+    {
+      "type": "explicit_rail_identities",
+      "hard": true,
+      "verified": true,
+      "rail_ids": [
+        "RA",
+        "RB"
+      ],
+      "facing_rail": "RA",
+      "boxes": {
+        "RA": [
+          0,
+          0,
+          84,
+          8
+        ],
+        "RB": [
+          0,
+          116,
+          84,
+          124
+        ]
+      },
+      "sign": 1,
+      "evidence": {
+        "actual_SD_components": {
+          "RA": [
+            "SD",
+            14
+          ],
+          "RB": [
+            "SD",
+            13
+          ]
+        },
+        "ordered_centers": [
+          4.0,
+          120.0
+        ],
+        "boxes": {
+          "RA": [
+            0,
+            0,
+            84,
+            8
+          ],
+          "RB": [
+            0,
+            116,
+            84,
+            124
+          ]
+        },
+        "facing_rail": "RA"
+      }
+    }
+  ]
+}

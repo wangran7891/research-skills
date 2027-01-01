@@ -1,0 +1,1 @@
+{"kind":"facing_rows","name":"FRESH_FACING","left":{"kind":"logic3_inv","name":"L","Wpull":20,"Wload":8,"height":168,"tracks":[24,40,56]},"right":{"kind":"logic3_nand","name":"R","Wbottom":16,"Wtop":24,"Wload":4,"height":168,"tracks":[24,40,56]}}

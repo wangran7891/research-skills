@@ -1,0 +1,47 @@
+{
+  "stack": "SD_G_U_CUT_no_active_no_ESL",
+  "layers": {
+    "SD": [
+      1,
+      0
+    ],
+    "G": [
+      2,
+      0
+    ],
+    "U": [
+      3,
+      0
+    ],
+    "CUT": [
+      4,
+      0
+    ]
+  },
+  "axes": {
+    "channel": "Y",
+    "rail": "X"
+  },
+  "units": "integer_um",
+  "dimensions": "drawn_only",
+  "name": "neutral_mixed_L3_L9",
+  "classification": "SYNTHETIC_DRAWN_MIXED_PROFILE",
+  "rules": {
+    "W_grid": 4,
+    "Wf_max": 32,
+    "metal_width": 4,
+    "metal_space": 6,
+    "gate_overlap_min": 2,
+    "via_size": 2,
+    "via_space": 2,
+    "via_enclosure": 2,
+    "via_other_clear": 4,
+    "via_channel_clear": 4,
+    "channel_clear_strict": false,
+    "min_cuts": 2,
+    "allowed_drawn_L": [
+      3,
+      9
+    ]
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "schema": 1,
+  "mode": "SYNTHETIC",
+  "source": "Synthetic p-type topology example; no device model or performance claim",
+  "devices": [
+    {
+      "id": "M1",
+      "role": "input_positive",
+      "kind": "TFT",
+      "terminals": {
+        "D": "OUTM",
+        "G": "IP",
+        "S": "TAIL"
+      }
+    },
+    {
+      "id": "M2",
+      "role": "input_negative",
+      "kind": "TFT",
+      "terminals": {
+        "D": "OUTP",
+        "G": "IM",
+        "S": "TAIL"
+      }
+    },
+    {
+      "id": "M3",
+      "role": "load_left",
+      "kind": "TFT",
+      "terminals": {
+        "D": "VSS",
+        "G": "VSS",
+        "S": "OUTM"
+      }
+    },
+    {
+      "id": "M4",
+      "role": "load_right",
+      "kind": "TFT",
+      "terminals": {
+        "D": "VSS",
+        "G": "VSS",
+        "S": "OUTP"
+      }
+    },
+    {
+      "id": "M5",
+      "role": "tail",
+      "kind": "TFT",
+      "terminals": {
+        "D": "TAIL",
+        "G": "BIAS",
+        "S": "VDD"
+      }
+    },
+    {
+      "id": "M6",
+      "role": "mirror_reference",
+      "kind": "TFT",
+      "terminals": {
+        "D": "BIAS",
+        "G": "BIAS",
+        "S": "VDD"
+      }
+    },
+    {
+      "id": "M7",
+      "role": "mirror_output",
+      "kind": "TFT",
+      "terminals": {
+        "D": "I_TEST",
+        "G": "BIAS",
+        "S": "VDD"
+      }
+    }
+  ],
+  "ports": [
+    "IP",
+    "IM",
+    "OUTM",
+    "OUTP",
+    "VDD",
+    "VSS",
+    "BIAS",
+    "I_TEST"
+  ],
+  "motifs": [
+    {
+      "id": "input",
+      "kind": "diff_pair",
+      "devices": [
+        "M1",
+        "M2",
+        "M5"
+      ],
+      "relations": [
+        {
+          "a": "M1.S",
+          "b": "M2.S",
+          "op": "same"
+        },
+        {
+          "a": "M1.S",
+          "b": "M5.D",
+          "op": "same"
+        },
+        {
+          "a": "M1.G",
+          "b": "M2.G",
+          "op": "different"
+        },
+        {
+          "a": "M1.D",
+          "b": "M2.D",
+          "op": "different"
+        }
+      ],
+      "placement_intent": "Shared tail on differential axis; separate inputs/outputs"
+    },
+    {
+      "id": "load",
+      "kind": "custom",
+      "devices": [
+        "M3",
+        "M4",
+        "M1",
+        "M2"
+      ],
+      "relations": [
+        {
+          "a": "M3.G",
+          "b": "M3.D",
+          "op": "same"
+        },
+        {
+          "a": "M4.G",
+          "b": "M4.D",
+          "op": "same"
+        },
+        {
+          "a": "M3.S",
+          "b": "M1.D",
+          "op": "same"
+        },
+        {
+          "a": "M4.S",
+          "b": "M2.D",
+          "op": "same"
+        },
+        {
+          "a": "M3.S",
+          "b": "M4.S",
+          "op": "different"
+        }
+      ],
+      "placement_intent": "Matched diode loads; illustrative topology only"
+    },
+    {
+      "id": "bias",
+      "kind": "mirror",
+      "devices": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "relations": [
+        {
+          "a": "M6.G",
+          "b": "M6.D",
+          "op": "same"
+        },
+        {
+          "a": "M5.G",
+          "b": "M6.G",
+          "op": "same"
+        },
+        {
+          "a": "M7.G",
+          "b": "M6.G",
+          "op": "same"
+        },
+        {
+          "a": "M6.S",
+          "b": "M7.S",
+          "op": "same"
+        },
+        {
+          "a": "M6.D",
+          "b": "M7.D",
+          "op": "different"
+        }
+      ],
+      "placement_intent": "Bias reference and output ratio 2:1 separate"
+    }
+  ],
+  "groups": [
+    {
+      "id": "input_pair",
+      "A": [
+        "M1"
+      ],
+      "B": [
+        "M2"
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "expected_units": {
+        "M1": 2,
+        "M2": 2
+      },
+      "unit_w_um": 40,
+      "unit_l_um": 12,
+      "unit_geometry_source": "synthetic identical channel units",
+      "geometry_tolerance_um": 0.01,
+      "strategy": "common_centroid",
+      "centroid_tolerance_um": 0.01,
+      "max_center_separation_um": 120,
+      "match_histograms": [
+        "orientation",
+        "contact_count"
+      ]
+    },
+    {
+      "id": "load_pair",
+      "A": [
+        "M3"
+      ],
+      "B": [
+        "M4"
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "expected_units": {
+        "M3": 1,
+        "M4": 1
+      },
+      "unit_w_um": 40,
+      "unit_l_um": 12,
+      "unit_geometry_source": "synthetic identical channel units",
+      "geometry_tolerance_um": 0.01,
+      "strategy": "adjacent_mirror",
+      "centroid_tolerance_um": 0.01,
+      "max_center_separation_um": 120,
+      "match_histograms": [
+        "orientation",
+        "contact_count"
+      ]
+    },
+    {
+      "id": "mirror_ratio",
+      "A": [
+        "M7"
+      ],
+      "B": [
+        "M6"
+      ],
+      "ratio": [
+        2,
+        1
+      ],
+      "expected_units": {
+        "M7": 4,
+        "M6": 2
+      },
+      "unit_w_um": 40,
+      "unit_l_um": 12,
+      "unit_geometry_source": "synthetic identical channel units",
+      "geometry_tolerance_um": 0.01,
+      "strategy": "common_centroid",
+      "centroid_tolerance_um": 0.01,
+      "max_center_separation_um": 120,
+      "match_histograms": [
+        "orientation",
+        "contact_count"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "outm_path",
+      "net": "OUTM",
+      "start": "M1.D",
+      "end": "OUTM",
+      "Imax_A": 0.000001,
+      "max_R_ohm": 100,
+      "max_drop_V": 0.001,
+      "budget_source": "synthetic demonstration limits"
+    },
+    {
+      "id": "outp_path",
+      "net": "OUTP",
+      "start": "M2.D",
+      "end": "OUTP",
+      "Imax_A": 0.000001,
+      "max_R_ohm": 100,
+      "max_drop_V": 0.001,
+      "budget_source": "synthetic demonstration limits"
+    }
+  ],
+  "couplings": [
+    {
+      "id": "IP_OUTM",
+      "nets": [
+        "IP",
+        "OUTM"
+      ],
+      "layer_pair": "G-SD",
+      "max_extra_fF": 5,
+      "budget_source": "synthetic illustrative interaction budget"
+    },
+    {
+      "id": "IP_OUTP",
+      "nets": [
+        "IP",
+        "OUTP"
+      ],
+      "layer_pair": "G-SD",
+      "max_extra_fF": 5,
+      "budget_source": "synthetic illustrative interaction budget"
+    },
+    {
+      "id": "IM_OUTM",
+      "nets": [
+        "IM",
+        "OUTM"
+      ],
+      "layer_pair": "G-SD",
+      "max_extra_fF": 5,
+      "budget_source": "synthetic illustrative interaction budget"
+    },
+    {
+      "id": "IM_OUTP",
+      "nets": [
+        "IM",
+        "OUTP"
+      ],
+      "layer_pair": "G-SD",
+      "max_extra_fF": 5,
+      "budget_source": "synthetic illustrative interaction budget"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "output_resistance_balance",
+      "kind": "R",
+      "items": [
+        "outm_path",
+        "outp_path"
+      ],
+      "max_delta": 20
+    },
+    {
+      "id": "input_same_branch_coupling_balance",
+      "kind": "extra_C",
+      "items": [
+        "IP_OUTM",
+        "IM_OUTP"
+      ],
+      "max_delta": 2
+    },
+    {
+      "id": "cross_branch_coupling_balance",
+      "kind": "extra_C",
+      "items": [
+        "IP_OUTP",
+        "IM_OUTM"
+      ],
+      "max_delta": 2
+    }
+  ]
+}

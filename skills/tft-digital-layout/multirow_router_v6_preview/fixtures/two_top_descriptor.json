@@ -1,0 +1,63 @@
+{
+  "footprint": [
+    0,
+    0,
+    60,
+    124
+  ],
+  "ports": [
+    {
+      "net": "RA",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "RB",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "class_": "rail",
+      "direction": "both"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        75,
+        16,
+        112
+      ],
+      "class_": "signal",
+      "direction": "top"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        48,
+        75,
+        56,
+        112
+      ],
+      "class_": "signal",
+      "direction": "top"
+    }
+  ],
+  "rail_ids": [
+    "RA",
+    "RB"
+  ],
+  "facing_rail": "RA"
+}

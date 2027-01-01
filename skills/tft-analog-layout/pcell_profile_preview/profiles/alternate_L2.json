@@ -1,0 +1,44 @@
+{
+  "stack": "SD_G_U_CUT_no_active_no_ESL",
+  "layers": {
+    "SD": [
+      1,
+      0
+    ],
+    "G": [
+      2,
+      0
+    ],
+    "U": [
+      3,
+      0
+    ],
+    "CUT": [
+      4,
+      0
+    ]
+  },
+  "axes": {
+    "channel": "Y",
+    "rail": "X"
+  },
+  "units": "integer_um",
+  "dimensions": "drawn_only",
+  "name": "alternate_L2",
+  "classification": "SYNTHETIC_NON_USER_PROFILE",
+  "rules": {
+    "L": 2,
+    "W_grid": 6,
+    "Wf_max": 60,
+    "metal_width": 6,
+    "metal_space": 8,
+    "gate_overlap_min": 3,
+    "via_size": 3,
+    "via_space": 3,
+    "via_enclosure": 3,
+    "via_other_clear": 7,
+    "via_channel_clear": 7,
+    "channel_clear_strict": false,
+    "min_cuts": 3
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "BRANCH_CROSS",
+  "devices": [
+    {
+      "name": "a",
+      "D": "A",
+      "S": "R",
+      "G": "T",
+      "W_drawn": 24,
+      "L_drawn": [
+        3,
+        9
+      ],
+      "NF": 2
+    },
+    {
+      "name": "b",
+      "D": "B",
+      "S": "R",
+      "G": "H",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "c",
+      "D": "T",
+      "S": "A",
+      "G": "B",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "d",
+      "D": "U",
+      "S": "B",
+      "G": "H",
+      "W_drawn": 20,
+      "L_drawn": 9,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "k",
+      "devices": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "root": "R",
+      "orientation": "up"
+    }
+  ],
+  "ports": [
+    "R",
+    "H",
+    "T"
+  ]
+}

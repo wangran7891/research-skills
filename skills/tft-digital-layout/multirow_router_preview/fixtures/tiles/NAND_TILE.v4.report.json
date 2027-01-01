@@ -1,0 +1,1042 @@
+{
+  "status": "PASS",
+  "backend": "klayout",
+  "errors": [],
+  "metrics": {
+    "gds_dbu_um": 0.001,
+    "layer_components": {
+      "SD": 7,
+      "G": 3,
+      "U": 3
+    },
+    "effective_via_groups": 6,
+    "effective_cuts": 12,
+    "channels": 3,
+    "observed_channels": [
+      {
+        "axis": "Y",
+        "box": [
+          24,
+          56,
+          40,
+          60
+        ],
+        "lower_component": [
+          "SD",
+          4
+        ],
+        "upper_component": [
+          "SD",
+          5
+        ],
+        "gate_component": [
+          "G",
+          1
+        ]
+      },
+      {
+        "axis": "Y",
+        "box": [
+          24,
+          76,
+          40,
+          80
+        ],
+        "lower_component": [
+          "SD",
+          5
+        ],
+        "upper_component": [
+          "SD",
+          0
+        ],
+        "gate_component": [
+          "G",
+          2
+        ]
+      },
+      {
+        "axis": "Y",
+        "box": [
+          30,
+          96,
+          34,
+          100
+        ],
+        "lower_component": [
+          "SD",
+          0
+        ],
+        "upper_component": [
+          "SD",
+          1
+        ],
+        "gate_component": [
+          "G",
+          0
+        ]
+      }
+    ],
+    "nets": {
+      "VSS": 1,
+      "X": 1,
+      "Y": 1,
+      "VLOGIC": 1,
+      "B": 1,
+      "A": 1,
+      "VTUNE": 1
+    },
+    "pin_shapes": 13,
+    "bbox": [
+      0,
+      0,
+      84,
+      144
+    ]
+  },
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": true,
+      "net": "X",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16,
+      "evidence": {
+        "component": [
+          "SD",
+          5
+        ],
+        "face_separation": 16
+      }
+    },
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": true,
+      "net": "Y",
+      "lower_channel": 1,
+      "upper_channel": 2,
+      "max_face_separation": 16,
+      "evidence": {
+        "component": [
+          "SD",
+          0
+        ],
+        "face_separation": 16
+      }
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": true,
+      "value": "Y",
+      "evidence": null
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": true,
+      "evidence": null
+    },
+    {
+      "type": "three_rail_roles",
+      "hard": true,
+      "verified": true,
+      "roles": {
+        "VSS": "VSS",
+        "VLOGIC": "VLOGIC",
+        "VTUNE": "VTUNE"
+      },
+      "boxes": {
+        "VSS": [
+          0,
+          0,
+          84,
+          8
+        ],
+        "VLOGIC": [
+          0,
+          116,
+          84,
+          124
+        ],
+        "VTUNE": [
+          0,
+          136,
+          84,
+          144
+        ]
+      },
+      "sign": 1,
+      "bounds": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "evidence": {
+        "role_components": {
+          "VSS": [
+            "SD",
+            4
+          ],
+          "VLOGIC": [
+            "SD",
+            1
+          ],
+          "VTUNE": [
+            "SD",
+            6
+          ]
+        },
+        "signed_center_y": [
+          4.0,
+          120.0,
+          140.0
+        ],
+        "physical_rail_boxes": {
+          "VSS": [
+            0,
+            0,
+            84,
+            8
+          ],
+          "VLOGIC": [
+            0,
+            116,
+            84,
+            124
+          ],
+          "VTUNE": [
+            0,
+            136,
+            84,
+            144
+          ]
+        }
+      }
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": true,
+      "net": "VSS",
+      "box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "evidence": {
+        "box": [
+          0,
+          0,
+          84,
+          8
+        ],
+        "continuous": true
+      }
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": true,
+      "net": "VLOGIC",
+      "box": [
+        0,
+        116,
+        84,
+        124
+      ],
+      "evidence": {
+        "box": [
+          0,
+          116,
+          84,
+          124
+        ],
+        "continuous": true
+      }
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": true,
+      "net": "VTUNE",
+      "box": [
+        0,
+        136,
+        84,
+        144
+      ],
+      "evidence": {
+        "box": [
+          0,
+          136,
+          84,
+          144
+        ],
+        "continuous": true
+      }
+    },
+    {
+      "type": "signal_strip_access",
+      "hard": true,
+      "verified": true,
+      "net": "Y",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "expected_side": "bottom",
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "bounds": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "vss_box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "active_boundary_y": 56,
+      "evidence": {
+        "sd_component": [
+          "SD",
+          0
+        ],
+        "actual_track_landing_boxes": [
+          [
+            8,
+            15,
+            16,
+            25
+          ],
+          [
+            8,
+            27,
+            16,
+            37
+          ],
+          [
+            8,
+            39,
+            16,
+            49
+          ]
+        ],
+        "location": [
+          8,
+          12,
+          16,
+          49
+        ],
+        "vss": [
+          0,
+          0,
+          84,
+          8
+        ]
+      }
+    },
+    {
+      "type": "signal_strip_access",
+      "hard": true,
+      "verified": true,
+      "net": "B",
+      "box": [
+        56,
+        12,
+        64,
+        49
+      ],
+      "expected_side": "bottom",
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "bounds": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "vss_box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "active_boundary_y": 56,
+      "evidence": {
+        "sd_component": [
+          "SD",
+          3
+        ],
+        "actual_track_landing_boxes": [
+          [
+            56,
+            15,
+            64,
+            25
+          ],
+          [
+            56,
+            27,
+            64,
+            37
+          ],
+          [
+            56,
+            39,
+            64,
+            49
+          ]
+        ],
+        "location": [
+          56,
+          12,
+          64,
+          49
+        ],
+        "vss": [
+          0,
+          0,
+          84,
+          8
+        ]
+      }
+    },
+    {
+      "type": "signal_strip_access",
+      "hard": true,
+      "verified": true,
+      "net": "A",
+      "box": [
+        72,
+        12,
+        80,
+        49
+      ],
+      "expected_side": "bottom",
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "bounds": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "vss_box": [
+        0,
+        0,
+        84,
+        8
+      ],
+      "active_boundary_y": 56,
+      "evidence": {
+        "sd_component": [
+          "SD",
+          2
+        ],
+        "actual_track_landing_boxes": [
+          [
+            72,
+            15,
+            80,
+            25
+          ],
+          [
+            72,
+            27,
+            80,
+            37
+          ],
+          [
+            72,
+            39,
+            80,
+            49
+          ]
+        ],
+        "location": [
+          72,
+          12,
+          80,
+          49
+        ],
+        "vss": [
+          0,
+          0,
+          84,
+          8
+        ]
+      }
+    },
+    {
+      "type": "reserved_tracks",
+      "hard": true,
+      "verified": true,
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "x_range": [
+        0,
+        84
+      ],
+      "width": 4,
+      "clearance": 4,
+      "evidence": {
+        "clear_u_corridors": [
+          [
+            0,
+            14,
+            84,
+            26
+          ],
+          [
+            0,
+            26,
+            84,
+            38
+          ],
+          [
+            0,
+            38,
+            84,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "type": "explicit_load_identity",
+      "hard": true,
+      "verified": true,
+      "device": "LOAD",
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y",
+      "evidence": null
+    },
+    {
+      "type": "equal_height",
+      "hard": true,
+      "verified": true,
+      "height": 144,
+      "evidence": null
+    },
+    {
+      "type": "sd_role_geometry",
+      "hard": true,
+      "verified": true,
+      "scope": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "allowed": {
+        "VSS": [
+          [
+            24,
+            40,
+            40,
+            49
+          ],
+          [
+            24,
+            47,
+            40,
+            56
+          ],
+          [
+            0,
+            0,
+            84,
+            8
+          ],
+          [
+            30,
+            4,
+            34,
+            48
+          ]
+        ],
+        "X": [
+          [
+            24,
+            60,
+            40,
+            69
+          ],
+          [
+            24,
+            67,
+            40,
+            76
+          ]
+        ],
+        "Y": [
+          [
+            24,
+            80,
+            40,
+            89
+          ],
+          [
+            30,
+            87,
+            34,
+            96
+          ],
+          [
+            12,
+            84,
+            32,
+            92
+          ],
+          [
+            8,
+            16,
+            16,
+            88
+          ],
+          [
+            8,
+            12,
+            16,
+            49
+          ]
+        ],
+        "VLOGIC": [
+          [
+            30,
+            100,
+            34,
+            109
+          ],
+          [
+            30,
+            107,
+            34,
+            116
+          ],
+          [
+            0,
+            116,
+            84,
+            124
+          ],
+          [
+            30,
+            108,
+            34,
+            120
+          ]
+        ],
+        "VTUNE": [
+          [
+            0,
+            136,
+            84,
+            144
+          ],
+          [
+            43,
+            136,
+            53,
+            144
+          ]
+        ],
+        "B": [
+          [
+            55,
+            54,
+            65,
+            62
+          ],
+          [
+            56,
+            16,
+            64,
+            58
+          ],
+          [
+            56,
+            12,
+            64,
+            49
+          ]
+        ],
+        "A": [
+          [
+            71,
+            74,
+            81,
+            82
+          ],
+          [
+            72,
+            16,
+            80,
+            78
+          ],
+          [
+            72,
+            12,
+            80,
+            49
+          ]
+        ]
+      },
+      "required": [
+        {
+          "net": "VSS",
+          "box": [
+            30,
+            4,
+            34,
+            48
+          ]
+        },
+        {
+          "net": "VLOGIC",
+          "box": [
+            30,
+            108,
+            34,
+            120
+          ]
+        },
+        {
+          "net": "Y",
+          "box": [
+            12,
+            84,
+            32,
+            92
+          ]
+        },
+        {
+          "net": "Y",
+          "box": [
+            8,
+            16,
+            16,
+            88
+          ]
+        },
+        {
+          "net": "B",
+          "box": [
+            56,
+            16,
+            64,
+            58
+          ]
+        },
+        {
+          "net": "A",
+          "box": [
+            72,
+            16,
+            80,
+            78
+          ]
+        }
+      ],
+      "evidence": {
+        "unexpected_SD_pixels": 0,
+        "first_unexpected_SD": [],
+        "missing_required_connections": []
+      }
+    },
+    {
+      "type": "endpoint_roles",
+      "hard": true,
+      "verified": true,
+      "scope": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "external": [
+        "B",
+        "A",
+        "Y"
+      ],
+      "power": [
+        "VSS",
+        "VLOGIC",
+        "VTUNE"
+      ],
+      "local": [
+        "X"
+      ],
+      "pin_roles": [
+        {
+          "net": "VSS",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            24,
+            44,
+            40,
+            52
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "X",
+          "role": "local_electrode_probe",
+          "classification": "local_internal",
+          "box": [
+            24,
+            64,
+            40,
+            72
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "Y",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            30,
+            84,
+            34,
+            92
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VLOGIC",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            30,
+            104,
+            34,
+            112
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "B",
+          "role": "local_gate_contact",
+          "classification": "local_gate",
+          "box": [
+            43,
+            54,
+            53,
+            62
+          ],
+          "layer": "G"
+        },
+        {
+          "net": "A",
+          "role": "local_gate_contact",
+          "classification": "local_gate",
+          "box": [
+            43,
+            74,
+            53,
+            82
+          ],
+          "layer": "G"
+        },
+        {
+          "net": "VTUNE",
+          "role": "local_gate_contact",
+          "classification": "local_gate",
+          "box": [
+            43,
+            94,
+            53,
+            102
+          ],
+          "layer": "G"
+        },
+        {
+          "net": "VSS",
+          "role": "rail_VSS",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            0,
+            84,
+            8
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VLOGIC",
+          "role": "rail_VLOGIC",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            116,
+            84,
+            124
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VTUNE",
+          "role": "rail_VTUNE",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            136,
+            84,
+            144
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "Y",
+          "role": "signal_strip",
+          "classification": "external_signal",
+          "box": [
+            8,
+            12,
+            16,
+            49
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "B",
+          "role": "signal_strip",
+          "classification": "external_signal",
+          "box": [
+            56,
+            12,
+            64,
+            49
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "A",
+          "role": "signal_strip",
+          "classification": "external_signal",
+          "box": [
+            72,
+            12,
+            80,
+            49
+          ],
+          "layer": "SD"
+        }
+      ],
+      "evidence": {
+        "role_count": 13,
+        "unclassified_ports": [],
+        "external": [
+          "B",
+          "A",
+          "Y"
+        ],
+        "local": [
+          "X"
+        ],
+        "power": [
+          "VSS",
+          "VLOGIC",
+          "VTUNE"
+        ]
+      }
+    },
+    {
+      "type": "local_U_routes",
+      "hard": true,
+      "verified": true,
+      "routes": [
+        {
+          "net": "B",
+          "box": [
+            43,
+            54,
+            65,
+            62
+          ],
+          "route_um": 12
+        },
+        {
+          "net": "A",
+          "box": [
+            43,
+            74,
+            81,
+            82
+          ],
+          "route_um": 28
+        },
+        {
+          "net": "VTUNE",
+          "box": [
+            43,
+            94,
+            53,
+            144
+          ],
+          "route_um": 42
+        }
+      ],
+      "active_boundary": 56,
+      "local_nets": [
+        "X"
+      ],
+      "require_clear_band": true,
+      "scope": [
+        0,
+        0,
+        84,
+        144
+      ],
+      "evidence": {
+        "local_routes": [
+          {
+            "net": "B",
+            "actual_centerline_present": true,
+            "route_um": 12
+          },
+          {
+            "net": "A",
+            "actual_centerline_present": true,
+            "route_um": 28
+          },
+          {
+            "net": "VTUNE",
+            "actual_centerline_present": true,
+            "route_um": 42
+          }
+        ],
+        "local_internal_U_pixels": 0,
+        "require_clear_band": true
+      }
+    }
+  ],
+  "limits": "synthetic integer rectangular subset only; not foundry DRC/LVS/PEX"
+}

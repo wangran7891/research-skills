@@ -1,0 +1,365 @@
+{
+  "name": "OPPOSING_BRANCHES",
+  "devices": [
+    {
+      "name": "A0",
+      "D": "AZ",
+      "G": "G_A0",
+      "S": "RA",
+      "W_drawn": 52,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A1",
+      "D": "RA",
+      "G": "G_A1",
+      "S": "AC",
+      "W_drawn": 12,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A2",
+      "D": "AZ",
+      "G": "GSPLIT",
+      "S": "AT",
+      "W_drawn": 8,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A3",
+      "D": "AK",
+      "G": "G_A3",
+      "S": "AZ",
+      "W_drawn": 32,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A4",
+      "D": "AZ1",
+      "G": "GSPLIT",
+      "S": "AZ",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A5",
+      "D": "AC",
+      "G": "G_A5",
+      "S": "AM",
+      "W_drawn": 40,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A6",
+      "D": "AA1",
+      "G": "G_A6",
+      "S": "AC",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A7",
+      "D": "AL",
+      "G": "G_A7",
+      "S": "AK",
+      "W_drawn": 20,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A8",
+      "D": "AM",
+      "G": "G_A8",
+      "S": "AL",
+      "W_drawn": 8,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A9",
+      "D": "AL",
+      "G": "G_A9",
+      "S": "AA1",
+      "W_drawn": 52,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A10",
+      "D": "AR",
+      "G": "G_A10",
+      "S": "AT",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "A11",
+      "D": "AZ1",
+      "G": "G_A11",
+      "S": "AR",
+      "W_drawn": 24,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A12",
+      "D": "AL",
+      "G": "G_A12",
+      "S": "RB",
+      "W_drawn": 20,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "A13",
+      "D": "RB",
+      "G": "G_A13",
+      "S": "AR",
+      "W_drawn": 36,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B0",
+      "D": "BX",
+      "G": "G_B0",
+      "S": "RA",
+      "W_drawn": 52,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B1",
+      "D": "RA",
+      "G": "G_B1",
+      "S": "BY",
+      "W_drawn": 12,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B2",
+      "D": "BM",
+      "G": "G_B2",
+      "S": "RA",
+      "W_drawn": 20,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B3",
+      "D": "BX",
+      "G": "G_B3",
+      "S": "BN",
+      "W_drawn": 8,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B4",
+      "D": "BE",
+      "G": "G_B4",
+      "S": "BX",
+      "W_drawn": 32,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B5",
+      "D": "BD",
+      "G": "G_B5",
+      "S": "BY",
+      "W_drawn": 16,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B6",
+      "D": "BY",
+      "G": "G_B6",
+      "S": "BV",
+      "W_drawn": 40,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B7",
+      "D": "BX1",
+      "G": "G_B7",
+      "S": "BM",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B8",
+      "D": "BB1",
+      "G": "G_B8",
+      "S": "BM",
+      "W_drawn": 24,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B9",
+      "D": "BJ",
+      "G": "G_B9",
+      "S": "BN",
+      "W_drawn": 20,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B10",
+      "D": "BE",
+      "G": "G_B10",
+      "S": "BJ",
+      "W_drawn": 8,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B11",
+      "D": "BK",
+      "G": "G_B11",
+      "S": "BD",
+      "W_drawn": 52,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B12",
+      "D": "BK",
+      "G": "G_B12",
+      "S": "BV",
+      "W_drawn": 12,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B13",
+      "D": "BX1",
+      "G": "G_B13",
+      "S": "BK",
+      "W_drawn": 24,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B14",
+      "D": "BK",
+      "G": "G_B14",
+      "S": "BB1",
+      "W_drawn": 32,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "B15",
+      "D": "BJ",
+      "G": "G_B15",
+      "S": "RB",
+      "W_drawn": 20,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "B16",
+      "D": "RB",
+      "G": "G_B16",
+      "S": "BK",
+      "W_drawn": 36,
+      "L_drawn": 9,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "A",
+      "devices": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "root": "RA",
+      "orientation": "up"
+    },
+    {
+      "id": "B",
+      "devices": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16"
+      ],
+      "root": "RA",
+      "orientation": "down"
+    }
+  ],
+  "ports": [
+    "GSPLIT",
+    "G_A0",
+    "G_A1",
+    "G_A10",
+    "G_A11",
+    "G_A12",
+    "G_A13",
+    "G_A3",
+    "G_A5",
+    "G_A6",
+    "G_A7",
+    "G_A8",
+    "G_A9",
+    "G_B0",
+    "G_B1",
+    "G_B10",
+    "G_B11",
+    "G_B12",
+    "G_B13",
+    "G_B14",
+    "G_B15",
+    "G_B16",
+    "G_B2",
+    "G_B3",
+    "G_B4",
+    "G_B5",
+    "G_B6",
+    "G_B7",
+    "G_B8",
+    "G_B9",
+    "RA",
+    "RB"
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "TFT Digital Layout"
+  short_description: "TFT digital standard-cell layout and checks"
+policy:
+  allow_implicit_invocation: true

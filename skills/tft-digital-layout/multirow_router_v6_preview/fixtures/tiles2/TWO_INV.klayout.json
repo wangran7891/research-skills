@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "backend": "klayout",
+  "errors": [],
+  "metrics": {
+    "channel_count": 2,
+    "observed_channels": [
+      {
+        "axis": "Y",
+        "box": [
+          24,
+          76,
+          32,
+          80
+        ],
+        "lower_component": [
+          "SD",
+          11
+        ],
+        "upper_component": [
+          "SD",
+          15
+        ],
+        "gate_component": [
+          "G",
+          4
+        ]
+      },
+      {
+        "axis": "Y",
+        "box": [
+          26,
+          96,
+          30,
+          100
+        ],
+        "lower_component": [
+          "SD",
+          15
+        ],
+        "upper_component": [
+          "SD",
+          10
+        ],
+        "gate_component": [
+          "G",
+          5
+        ]
+      }
+    ],
+    "SD_components": 4,
+    "effective_cuts": 8,
+    "via_groups": 4,
+    "channel_only_spacing_exemptions": [],
+    "ordinary_spacing_failures": [],
+    "bbox": [
+      0,
+      0,
+      60,
+      124
+    ],
+    "drawn_dimensions": true,
+    "finished_dimensions": "UNKNOWN_NO_TRANSFORM"
+  },
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": true,
+      "net": "Y",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16,
+      "evidence": {
+        "physical_component": [
+          "SD",
+          15
+        ],
+        "separation": 16
+      }
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": true,
+      "value": "Y",
+      "evidence": null
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": true,
+      "evidence": null
+    },
+    {
+      "type": "explicit_rail_identities",
+      "hard": true,
+      "verified": true,
+      "rail_ids": [
+        "RA",
+        "RB"
+      ],
+      "facing_rail": "RA",
+      "boxes": {
+        "RA": [
+          0,
+          0,
+          60,
+          8
+        ],
+        "RB": [
+          0,
+          116,
+          60,
+          124
+        ]
+      },
+      "sign": 1,
+      "evidence": {
+        "actual_SD_components": {
+          "RA": [
+            "SD",
+            11
+          ],
+          "RB": [
+            "SD",
+            10
+          ]
+        },
+        "ordered_centers": [
+          4.0,
+          120.0
+        ],
+        "boxes": {
+          "RA": [
+            0,
+            0,
+            60,
+            8
+          ],
+          "RB": [
+            0,
+            116,
+            60,
+            124
+          ]
+        },
+        "facing_rail": "RA"
+      }
+    }
+  ]
+}

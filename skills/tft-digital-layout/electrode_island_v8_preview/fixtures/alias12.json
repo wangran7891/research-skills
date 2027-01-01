@@ -1,0 +1,154 @@
+{
+  "name": "ALIASED_OCCURRENCES",
+  "devices": [
+    {
+      "name": "P00",
+      "D": "Pa",
+      "G": "SHARED_GATE",
+      "S": "R0",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P01",
+      "D": "Pc",
+      "G": "PMID",
+      "S": "Pa",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P02",
+      "D": "R1",
+      "G": "PEND",
+      "S": "Pc",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P10",
+      "D": "Pb",
+      "G": "SHARED_GATE",
+      "S": "R0",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P11",
+      "D": "Pd",
+      "G": "PMID",
+      "S": "Pb",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "P12",
+      "D": "R1",
+      "G": "PEND",
+      "S": "Pd",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q00",
+      "D": "Qa",
+      "G": "SHARED_GATE",
+      "S": "R0_TOP_LITERAL",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q01",
+      "D": "Qc",
+      "G": "QMID",
+      "S": "Qa",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q02",
+      "D": "R1_Q_LITERAL",
+      "G": "QEND",
+      "S": "Qc",
+      "W_drawn": 16,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q10",
+      "D": "Qb",
+      "G": "SHARED_GATE",
+      "S": "R0_TOP_LITERAL",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q11",
+      "D": "Qd",
+      "G": "QMID",
+      "S": "Qb",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    },
+    {
+      "name": "Q12",
+      "D": "R1_Q_LITERAL",
+      "G": "QEND",
+      "S": "Qd",
+      "W_drawn": 12,
+      "L_drawn": 4,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "P",
+      "devices": [
+        "P00",
+        "P01",
+        "P02",
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "root": "R0",
+      "orientation": "up"
+    },
+    {
+      "id": "Q",
+      "devices": [
+        "Q00",
+        "Q01",
+        "Q02",
+        "Q10",
+        "Q11",
+        "Q12"
+      ],
+      "root": "R0_TOP_LITERAL",
+      "orientation": "down"
+    }
+  ],
+  "ports": [
+    "PEND",
+    "PMID",
+    "QEND",
+    "QMID",
+    "R0",
+    "R1",
+    "SHARED_GATE"
+  ],
+  "physical_end_aliases": {
+    "R0_TOP_LITERAL": "R0",
+    "R1_Q_LITERAL": "R1"
+  }
+}

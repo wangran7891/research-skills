@@ -1,0 +1,35 @@
+{
+  "stack": "synthetic_SD_G_U_CUT",
+  "no_active": true,
+  "no_ESL": true,
+  "axis": "Y",
+  "L": 4,
+  "Wgrid": 4,
+  "Wf_max": 32,
+  "metal_width": 4,
+  "metal_space": 4,
+  "gate_ov": 2,
+  "via_size": 2,
+  "via_space": 2,
+  "via_enc": 2,
+  "via_clear": 4,
+  "min_cuts": 2,
+  "layers": {
+    "SD": [
+      1,
+      0
+    ],
+    "G": [
+      2,
+      0
+    ],
+    "U": [
+      3,
+      0
+    ],
+    "CUT": [
+      4,
+      0
+    ]
+  }
+}

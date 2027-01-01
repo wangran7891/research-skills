@@ -1,0 +1,49 @@
+{
+  "name": "CHAIN_CROSS",
+  "devices": [
+    {
+      "name": "a",
+      "D": "X",
+      "S": "R",
+      "G": "Z",
+      "W_drawn": 12,
+      "L_drawn": 3,
+      "NF": 1
+    },
+    {
+      "name": "b",
+      "D": "Y",
+      "S": "X",
+      "G": "F",
+      "W_drawn": 24,
+      "L_drawn": 9,
+      "NF": 1
+    },
+    {
+      "name": "c",
+      "D": "Z",
+      "S": "Y",
+      "G": "R",
+      "W_drawn": 16,
+      "L_drawn": 3,
+      "NF": 1
+    }
+  ],
+  "kernels": [
+    {
+      "id": "k",
+      "devices": [
+        "a",
+        "b",
+        "c"
+      ],
+      "root": "R",
+      "orientation": "up"
+    }
+  ],
+  "ports": [
+    "R",
+    "Z",
+    "F"
+  ]
+}

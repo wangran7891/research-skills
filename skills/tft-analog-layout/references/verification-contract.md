@@ -15,3 +15,6 @@ For each real foundry rule record source edition/page, layer(s), rule units (dra
 
 ## Useful acceptance output
 Independent GDS device/pin connectivity table, path and centroid report with actual geometric evidence, per-pair overlap metrics & environment, compactness comparison, rule table (fail/unknown included), schematic/geometry source hashes, final preview, GDS + source & frozen netlist + reproducible scripts and ZIP CRC. Record pass scope; user review before batch expansion. Organize versioned task artifacts and update project progress/worktree before notifying completion.
+
+## Role-first coverage and pre-PEX estimation
+For new designs, freeze a topology contract and the complete intended matching groups, path budgets and pair coupling inventory before inspecting generated layout. Use [topology-driven-layout.md](topology-driven-layout.md), [ratio-matching.md](ratio-matching.md), and [parasitic-budget.md](parasitic-budget.md). The new structured evidence auditor augments, not replaces, actual polygon/path extraction and the original equal-pair geometry checks. Its demo is synthetic only.

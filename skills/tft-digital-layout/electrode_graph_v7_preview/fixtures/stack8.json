@@ -1,0 +1,9 @@
+{"name":"STACK_BRANCH_8","root":"A","ports":["A","OUT","G0","GB","GC","CTRL"],"devices":[
+{"name":"M0","D":"B","G":"G0","S":"A","W_drawn":12,"L_drawn":4,"NF":1},
+{"name":"M1","D":"C","G":"G0","S":"B","W_drawn":12,"L_drawn":4,"NF":1},
+{"name":"M2","D":"D1","G":"GB","S":"C","W_drawn":16,"L_drawn":4,"NF":1},
+{"name":"M3","D":"D2","G":"GB","S":"C","W_drawn":12,"L_drawn":4,"NF":1},
+{"name":"M4","D":"E","G":"GC","S":"D1","W_drawn":16,"L_drawn":4,"NF":1},
+{"name":"M5","D":"E","G":"GC","S":"D2","W_drawn":12,"L_drawn":4,"NF":1},
+{"name":"M6","D":"E","G":"E","S":"F","W_drawn":12,"L_drawn":4,"NF":1},
+{"name":"M7","D":"OUT","G":"CTRL","S":"F","W_drawn":8,"L_drawn":4,"NF":1}]}

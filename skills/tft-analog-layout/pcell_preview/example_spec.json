@@ -1,0 +1,1 @@
+{"kind":"series","name":"CHAIN_FRESH","devices":[{"name":"M1","D":"J1","G":"A","S":"S","W":12,"L":4,"NF":1},{"name":"M2","D":"J2","G":"B","S":"J1","W":8,"L":4,"NF":1},{"name":"M3","D":"D","G":"C","S":"J2","W":20,"L":4,"NF":1}],"sd_nets":["S","J1","J2","D"]}

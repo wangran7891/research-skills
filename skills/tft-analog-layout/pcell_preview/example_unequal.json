@@ -1,0 +1,1 @@
+{"kind":"series","name":"SER_VALLEY_32_4_20","devices":[{"name":"M1","D":"X","G":"A","S":"S","W":32,"L":4,"NF":1},{"name":"M2","D":"Y","G":"B","S":"X","W":4,"L":4,"NF":1},{"name":"M3","D":"D","G":"C","S":"Y","W":20,"L":4,"NF":1}],"sd_nets":["S","X","Y","D"]}

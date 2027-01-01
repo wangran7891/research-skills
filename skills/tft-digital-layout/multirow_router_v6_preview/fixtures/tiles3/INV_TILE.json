@@ -1,0 +1,1569 @@
+{
+  "name": "INV_TILE",
+  "kind": "logic3",
+  "status": "SYNTHETIC_NOFAB",
+  "process": {
+    "stack": "synthetic_SD_G_U_CUT",
+    "no_active": true,
+    "no_ESL": true,
+    "axis": "Y",
+    "L": 4,
+    "Wgrid": 4,
+    "Wf_max": 32,
+    "metal_width": 4,
+    "metal_space": 4,
+    "gate_ov": 2,
+    "via_size": 2,
+    "via_space": 2,
+    "via_enc": 2,
+    "via_clear": 4,
+    "min_cuts": 2,
+    "layers": {
+      "SD": [
+        1,
+        0
+      ],
+      "G": [
+        2,
+        0
+      ],
+      "U": [
+        3,
+        0
+      ],
+      "CUT": [
+        4,
+        0
+      ]
+    }
+  },
+  "footprint": [
+    0,
+    0,
+    60,
+    144
+  ],
+  "rail_roles": {
+    "VSS": "VSS",
+    "VLOGIC": "VLOGIC",
+    "VTUNE": "VTUNE"
+  },
+  "rail_boxes": {
+    "VSS": [
+      0,
+      0,
+      60,
+      8
+    ],
+    "VLOGIC": [
+      0,
+      116,
+      60,
+      124
+    ],
+    "VTUNE": [
+      0,
+      136,
+      60,
+      144
+    ]
+  },
+  "tracks": [
+    20,
+    32,
+    44
+  ],
+  "signal_side": "VSS",
+  "port_boxes": {
+    "Y": [
+      8,
+      12,
+      16,
+      49
+    ],
+    "A": [
+      48,
+      12,
+      56,
+      49
+    ]
+  },
+  "output": "Y",
+  "inputs": [
+    "A"
+  ],
+  "load_device": "LOAD",
+  "function_claim": "explicit_connection_graph_only",
+  "layout_profile": "synthetic_compact_logic_v4",
+  "endpoint_roles": [
+    {
+      "net": "VSS",
+      "role": "local_electrode_probe",
+      "classification": "local_probe",
+      "box": [
+        24,
+        64,
+        32,
+        72
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "Y",
+      "role": "local_electrode_probe",
+      "classification": "local_probe",
+      "box": [
+        26,
+        84,
+        30,
+        92
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "VLOGIC",
+      "role": "local_electrode_probe",
+      "classification": "local_probe",
+      "box": [
+        26,
+        104,
+        30,
+        112
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "A",
+      "role": "local_gate_contact",
+      "classification": "local_gate",
+      "box": [
+        35,
+        74,
+        45,
+        82
+      ],
+      "layer": "G"
+    },
+    {
+      "net": "VTUNE",
+      "role": "local_gate_contact",
+      "classification": "local_gate",
+      "box": [
+        35,
+        94,
+        45,
+        102
+      ],
+      "layer": "G"
+    },
+    {
+      "net": "VSS",
+      "role": "rail_VSS",
+      "classification": "supply_bias",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "VLOGIC",
+      "role": "rail_VLOGIC",
+      "classification": "supply_bias",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "VTUNE",
+      "role": "rail_VTUNE",
+      "classification": "supply_bias",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "Y",
+      "role": "signal_strip",
+      "classification": "external_signal",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "layer": "SD"
+    },
+    {
+      "net": "A",
+      "role": "signal_strip",
+      "classification": "external_signal",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "layer": "SD"
+    }
+  ],
+  "placement_plan": {
+    "VSS": [
+      [
+        24,
+        60,
+        32,
+        69
+      ],
+      [
+        24,
+        67,
+        32,
+        76
+      ],
+      [
+        0,
+        0,
+        60,
+        8
+      ],
+      [
+        26,
+        4,
+        30,
+        68
+      ]
+    ],
+    "Y": [
+      [
+        24,
+        80,
+        32,
+        89
+      ],
+      [
+        26,
+        87,
+        30,
+        96
+      ],
+      [
+        12,
+        84,
+        28,
+        92
+      ],
+      [
+        8,
+        16,
+        16,
+        88
+      ],
+      [
+        8,
+        12,
+        16,
+        49
+      ]
+    ],
+    "VLOGIC": [
+      [
+        26,
+        100,
+        30,
+        109
+      ],
+      [
+        26,
+        107,
+        30,
+        116
+      ],
+      [
+        0,
+        116,
+        60,
+        124
+      ],
+      [
+        26,
+        108,
+        30,
+        120
+      ]
+    ],
+    "VTUNE": [
+      [
+        0,
+        136,
+        60,
+        144
+      ],
+      [
+        35,
+        136,
+        45,
+        144
+      ]
+    ],
+    "A": [
+      [
+        47,
+        74,
+        57,
+        82
+      ],
+      [
+        48,
+        16,
+        56,
+        78
+      ],
+      [
+        48,
+        12,
+        56,
+        49
+      ]
+    ]
+  },
+  "required_SD_connections": [
+    {
+      "net": "VSS",
+      "box": [
+        26,
+        4,
+        30,
+        68
+      ]
+    },
+    {
+      "net": "VLOGIC",
+      "box": [
+        26,
+        108,
+        30,
+        120
+      ]
+    },
+    {
+      "net": "Y",
+      "box": [
+        12,
+        84,
+        28,
+        92
+      ]
+    },
+    {
+      "net": "Y",
+      "box": [
+        8,
+        16,
+        16,
+        88
+      ]
+    },
+    {
+      "net": "A",
+      "box": [
+        48,
+        16,
+        56,
+        78
+      ]
+    }
+  ],
+  "local_U_plan": [
+    {
+      "net": "A",
+      "box": [
+        35,
+        74,
+        57,
+        82
+      ],
+      "route_um": 12
+    },
+    {
+      "net": "VTUNE",
+      "box": [
+        35,
+        94,
+        45,
+        144
+      ],
+      "route_um": 42
+    }
+  ],
+  "core_box": {
+    "VSS": [
+      [
+        24,
+        60,
+        32,
+        69
+      ],
+      [
+        24,
+        67,
+        32,
+        76
+      ]
+    ],
+    "Y": [
+      [
+        24,
+        80,
+        32,
+        89
+      ],
+      [
+        26,
+        87,
+        30,
+        96
+      ]
+    ],
+    "VLOGIC": [
+      [
+        26,
+        100,
+        30,
+        109
+      ],
+      [
+        26,
+        107,
+        30,
+        116
+      ]
+    ]
+  },
+  "devices": [
+    {
+      "name": "PD",
+      "D": "Y",
+      "G": "A",
+      "S": "VSS",
+      "W": 8,
+      "L": 4,
+      "NF": 1
+    },
+    {
+      "name": "LOAD",
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y",
+      "W": 4,
+      "L": 4,
+      "NF": 1
+    }
+  ],
+  "channels": [
+    {
+      "device": "PD",
+      "axis": "Y",
+      "box": [
+        24,
+        76,
+        32,
+        80
+      ],
+      "D": "Y",
+      "G": "A",
+      "S": "VSS",
+      "lower": "VSS",
+      "upper": "Y"
+    },
+    {
+      "device": "LOAD",
+      "axis": "Y",
+      "box": [
+        26,
+        96,
+        30,
+        100
+      ],
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y",
+      "lower": "Y",
+      "upper": "VLOGIC"
+    }
+  ],
+  "anchors": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        68
+      ],
+      "role": "electrode0"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        68
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        88
+      ],
+      "role": "electrode1"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        88
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        108
+      ],
+      "role": "electrode2"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        108
+      ],
+      "role": "local_electrode_probe"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        40,
+        78
+      ],
+      "role": "local_gate_contact"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        28,
+        75
+      ],
+      "role": "PD.lower"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        80
+      ],
+      "role": "PD.upper"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        28,
+        76
+      ],
+      "role": "PD.G"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        40,
+        98
+      ],
+      "role": "local_gate_contact"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        28,
+        95
+      ],
+      "role": "LOAD.lower"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        28,
+        100
+      ],
+      "role": "LOAD.upper"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        28,
+        96
+      ],
+      "role": "LOAD.G"
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "point": [
+        30,
+        4
+      ],
+      "role": "rail_VSS"
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "point": [
+        30,
+        120
+      ],
+      "role": "rail_VLOGIC"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "point": [
+        30,
+        140
+      ],
+      "role": "rail_VTUNE"
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "point": [
+        12,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "point": [
+        40,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        40,
+        78
+      ],
+      "role": "viaU_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        52,
+        78
+      ],
+      "role": "via_A"
+    },
+    {
+      "net": "A",
+      "layer": "U",
+      "point": [
+        52,
+        78
+      ],
+      "role": "viaU_A"
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "point": [
+        52,
+        30
+      ],
+      "role": "signal_strip"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "point": [
+        40,
+        98
+      ],
+      "role": "via_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "U",
+      "point": [
+        40,
+        98
+      ],
+      "role": "viaU_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "point": [
+        40,
+        140
+      ],
+      "role": "via_VTUNE"
+    },
+    {
+      "net": "VTUNE",
+      "layer": "U",
+      "point": [
+        40,
+        140
+      ],
+      "role": "viaU_VTUNE"
+    }
+  ],
+  "pins": [
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        24,
+        64,
+        32,
+        72
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        68
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        26,
+        84,
+        30,
+        92
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        88
+      ]
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        26,
+        104,
+        30,
+        112
+      ],
+      "role": "local_electrode_probe",
+      "side": "internal",
+      "anchor": [
+        28,
+        108
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "G",
+      "box": [
+        35,
+        74,
+        45,
+        82
+      ],
+      "role": "local_gate_contact",
+      "side": "internal",
+      "anchor": [
+        40,
+        78
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "layer": "G",
+      "box": [
+        35,
+        94,
+        45,
+        102
+      ],
+      "role": "local_gate_contact",
+      "side": "internal",
+      "anchor": [
+        40,
+        98
+      ]
+    },
+    {
+      "net": "VSS",
+      "layer": "SD",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "role": "rail_VSS",
+      "side": "both",
+      "anchor": [
+        30,
+        4
+      ]
+    },
+    {
+      "net": "VLOGIC",
+      "layer": "SD",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ],
+      "role": "rail_VLOGIC",
+      "side": "both",
+      "anchor": [
+        30,
+        120
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "layer": "SD",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ],
+      "role": "rail_VTUNE",
+      "side": "both",
+      "anchor": [
+        30,
+        140
+      ]
+    },
+    {
+      "net": "Y",
+      "layer": "SD",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        12,
+        30
+      ]
+    },
+    {
+      "net": "A",
+      "layer": "SD",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "role": "signal_strip",
+      "side": "bottom",
+      "anchor": [
+        52,
+        30
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "type": "shared_sd",
+      "hard": true,
+      "verified": null,
+      "net": "Y",
+      "lower_channel": 0,
+      "upper_channel": 1,
+      "max_face_separation": 16
+    },
+    {
+      "type": "axis",
+      "hard": true,
+      "verified": null,
+      "value": "Y"
+    },
+    {
+      "type": "no_u_over_channel",
+      "hard": true,
+      "verified": null
+    },
+    {
+      "type": "three_rail_roles",
+      "hard": true,
+      "verified": null,
+      "roles": {
+        "VSS": "VSS",
+        "VLOGIC": "VLOGIC",
+        "VTUNE": "VTUNE"
+      },
+      "boxes": {
+        "VSS": [
+          0,
+          0,
+          60,
+          8
+        ],
+        "VLOGIC": [
+          0,
+          116,
+          60,
+          124
+        ],
+        "VTUNE": [
+          0,
+          136,
+          60,
+          144
+        ]
+      },
+      "sign": 1,
+      "bounds": [
+        0,
+        0,
+        60,
+        144
+      ]
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": null,
+      "net": "VSS",
+      "box": [
+        0,
+        0,
+        60,
+        8
+      ]
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": null,
+      "net": "VLOGIC",
+      "box": [
+        0,
+        116,
+        60,
+        124
+      ]
+    },
+    {
+      "type": "x_rail",
+      "hard": true,
+      "verified": null,
+      "net": "VTUNE",
+      "box": [
+        0,
+        136,
+        60,
+        144
+      ]
+    },
+    {
+      "type": "signal_strip_access",
+      "hard": true,
+      "verified": null,
+      "net": "Y",
+      "box": [
+        8,
+        12,
+        16,
+        49
+      ],
+      "expected_side": "bottom",
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "bounds": [
+        0,
+        0,
+        60,
+        144
+      ],
+      "vss_box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "active_boundary_y": 76
+    },
+    {
+      "type": "signal_strip_access",
+      "hard": true,
+      "verified": null,
+      "net": "A",
+      "box": [
+        48,
+        12,
+        56,
+        49
+      ],
+      "expected_side": "bottom",
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "bounds": [
+        0,
+        0,
+        60,
+        144
+      ],
+      "vss_box": [
+        0,
+        0,
+        60,
+        8
+      ],
+      "active_boundary_y": 76
+    },
+    {
+      "type": "reserved_tracks",
+      "hard": true,
+      "verified": null,
+      "tracks": [
+        20,
+        32,
+        44
+      ],
+      "x_range": [
+        0,
+        60
+      ],
+      "width": 4,
+      "clearance": 4
+    },
+    {
+      "type": "explicit_load_identity",
+      "hard": true,
+      "verified": null,
+      "device": "LOAD",
+      "D": "VLOGIC",
+      "G": "VTUNE",
+      "S": "Y"
+    },
+    {
+      "type": "equal_height",
+      "hard": true,
+      "verified": null,
+      "height": 144
+    },
+    {
+      "type": "sd_role_geometry",
+      "hard": true,
+      "verified": null,
+      "scope": [
+        0,
+        0,
+        60,
+        144
+      ],
+      "allowed": {
+        "VSS": [
+          [
+            24,
+            60,
+            32,
+            69
+          ],
+          [
+            24,
+            67,
+            32,
+            76
+          ],
+          [
+            0,
+            0,
+            60,
+            8
+          ],
+          [
+            26,
+            4,
+            30,
+            68
+          ]
+        ],
+        "Y": [
+          [
+            24,
+            80,
+            32,
+            89
+          ],
+          [
+            26,
+            87,
+            30,
+            96
+          ],
+          [
+            12,
+            84,
+            28,
+            92
+          ],
+          [
+            8,
+            16,
+            16,
+            88
+          ],
+          [
+            8,
+            12,
+            16,
+            49
+          ]
+        ],
+        "VLOGIC": [
+          [
+            26,
+            100,
+            30,
+            109
+          ],
+          [
+            26,
+            107,
+            30,
+            116
+          ],
+          [
+            0,
+            116,
+            60,
+            124
+          ],
+          [
+            26,
+            108,
+            30,
+            120
+          ]
+        ],
+        "VTUNE": [
+          [
+            0,
+            136,
+            60,
+            144
+          ],
+          [
+            35,
+            136,
+            45,
+            144
+          ]
+        ],
+        "A": [
+          [
+            47,
+            74,
+            57,
+            82
+          ],
+          [
+            48,
+            16,
+            56,
+            78
+          ],
+          [
+            48,
+            12,
+            56,
+            49
+          ]
+        ]
+      },
+      "required": [
+        {
+          "net": "VSS",
+          "box": [
+            26,
+            4,
+            30,
+            68
+          ]
+        },
+        {
+          "net": "VLOGIC",
+          "box": [
+            26,
+            108,
+            30,
+            120
+          ]
+        },
+        {
+          "net": "Y",
+          "box": [
+            12,
+            84,
+            28,
+            92
+          ]
+        },
+        {
+          "net": "Y",
+          "box": [
+            8,
+            16,
+            16,
+            88
+          ]
+        },
+        {
+          "net": "A",
+          "box": [
+            48,
+            16,
+            56,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "type": "endpoint_roles",
+      "hard": true,
+      "verified": null,
+      "scope": [
+        0,
+        0,
+        60,
+        144
+      ],
+      "external": [
+        "A",
+        "Y"
+      ],
+      "power": [
+        "VSS",
+        "VLOGIC",
+        "VTUNE"
+      ],
+      "local": [],
+      "pin_roles": [
+        {
+          "net": "VSS",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            24,
+            64,
+            32,
+            72
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "Y",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            26,
+            84,
+            30,
+            92
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VLOGIC",
+          "role": "local_electrode_probe",
+          "classification": "local_probe",
+          "box": [
+            26,
+            104,
+            30,
+            112
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "A",
+          "role": "local_gate_contact",
+          "classification": "local_gate",
+          "box": [
+            35,
+            74,
+            45,
+            82
+          ],
+          "layer": "G"
+        },
+        {
+          "net": "VTUNE",
+          "role": "local_gate_contact",
+          "classification": "local_gate",
+          "box": [
+            35,
+            94,
+            45,
+            102
+          ],
+          "layer": "G"
+        },
+        {
+          "net": "VSS",
+          "role": "rail_VSS",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            0,
+            60,
+            8
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VLOGIC",
+          "role": "rail_VLOGIC",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            116,
+            60,
+            124
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "VTUNE",
+          "role": "rail_VTUNE",
+          "classification": "supply_bias",
+          "box": [
+            0,
+            136,
+            60,
+            144
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "Y",
+          "role": "signal_strip",
+          "classification": "external_signal",
+          "box": [
+            8,
+            12,
+            16,
+            49
+          ],
+          "layer": "SD"
+        },
+        {
+          "net": "A",
+          "role": "signal_strip",
+          "classification": "external_signal",
+          "box": [
+            48,
+            12,
+            56,
+            49
+          ],
+          "layer": "SD"
+        }
+      ]
+    },
+    {
+      "type": "local_U_routes",
+      "hard": true,
+      "verified": null,
+      "routes": [
+        {
+          "net": "A",
+          "box": [
+            35,
+            74,
+            57,
+            82
+          ],
+          "route_um": 12
+        },
+        {
+          "net": "VTUNE",
+          "box": [
+            35,
+            94,
+            45,
+            144
+          ],
+          "route_um": 42
+        }
+      ],
+      "active_boundary": 76,
+      "local_nets": [],
+      "require_clear_band": true,
+      "scope": [
+        0,
+        0,
+        60,
+        144
+      ]
+    }
+  ],
+  "links": [
+    {
+      "net": "A",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          77,
+          39,
+          79
+        ],
+        [
+          41,
+          77,
+          43,
+          79
+        ]
+      ],
+      "lower_point": [
+        40,
+        78
+      ],
+      "upper_point": [
+        40,
+        78
+      ]
+    },
+    {
+      "net": "A",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          49,
+          77,
+          51,
+          79
+        ],
+        [
+          53,
+          77,
+          55,
+          79
+        ]
+      ],
+      "lower_point": [
+        52,
+        78
+      ],
+      "upper_point": [
+        52,
+        78
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "lower": "G",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          97,
+          39,
+          99
+        ],
+        [
+          41,
+          97,
+          43,
+          99
+        ]
+      ],
+      "lower_point": [
+        40,
+        98
+      ],
+      "upper_point": [
+        40,
+        98
+      ]
+    },
+    {
+      "net": "VTUNE",
+      "lower": "SD",
+      "upper": "U",
+      "cuts": [
+        [
+          37,
+          139,
+          39,
+          141
+        ],
+        [
+          41,
+          139,
+          43,
+          141
+        ]
+      ],
+      "lower_point": [
+        40,
+        140
+      ],
+      "upper_point": [
+        40,
+        140
+      ]
+    }
+  ],
+  "gds_dbu_um": 0.001,
+  "backend": "klayout"
+}

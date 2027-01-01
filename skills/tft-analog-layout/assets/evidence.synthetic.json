@@ -1,0 +1,300 @@
+{
+  "mode": "SYNTHETIC",
+  "geometry_source": "Hypothetical evidence hand-built for regression, NOT extracted GDS",
+  "groups": [
+    {
+      "id": "input_pair",
+      "readback_ref": "synthetic unit positions",
+      "units": [
+        {
+          "id": "M1.1",
+          "device": "M1",
+          "xy_um": [
+            -30,
+            -30
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M1.2",
+          "device": "M1",
+          "xy_um": [
+            30,
+            30
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M2.1",
+          "device": "M2",
+          "xy_um": [
+            -30,
+            30
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M2.2",
+          "device": "M2",
+          "xy_um": [
+            30,
+            -30
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        }
+      ]
+    },
+    {
+      "id": "load_pair",
+      "readback_ref": "synthetic adjacent pair",
+      "units": [
+        {
+          "id": "M3.1",
+          "device": "M3",
+          "xy_um": [
+            -40,
+            100
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M4.1",
+          "device": "M4",
+          "xy_um": [
+            40,
+            100
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        }
+      ]
+    },
+    {
+      "id": "mirror_ratio",
+      "readback_ref": "synthetic 4:2 array",
+      "units": [
+        {
+          "id": "M7.1",
+          "device": "M7",
+          "xy_um": [
+            170,
+            -140
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M7.2",
+          "device": "M7",
+          "xy_um": [
+            170,
+            -60
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M7.3",
+          "device": "M7",
+          "xy_um": [
+            330,
+            -140
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M7.4",
+          "device": "M7",
+          "xy_um": [
+            330,
+            -60
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M6.1",
+          "device": "M6",
+          "xy_um": [
+            220,
+            -100
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        },
+        {
+          "id": "M6.2",
+          "device": "M6",
+          "xy_um": [
+            280,
+            -100
+          ],
+          "w_um": 40,
+          "l_um": 12,
+          "orientation": "R0",
+          "contact_count": 2
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "outm_path",
+      "net": "OUTM",
+      "start": "M1.D",
+      "end": "OUTM",
+      "readback_ref": "synthetic path evidence",
+      "type": "series_path",
+      "segments": [
+        {
+          "layer": "SD",
+          "length_um": 120,
+          "width_um": 20,
+          "width_method": "constant_or_conservative_min"
+        },
+        {
+          "layer": "U",
+          "length_um": 100,
+          "width_um": 25,
+          "width_method": "constant_or_conservative_min"
+        }
+      ],
+      "via_arrays": [
+        {
+          "type": "SD-U",
+          "count": 2,
+          "equal_sharing": true
+        }
+      ],
+      "other_series_R_ohm": [
+        1,
+        3
+      ],
+      "contact_source": "synthetic access resistance interval"
+    },
+    {
+      "id": "outp_path",
+      "net": "OUTP",
+      "start": "M2.D",
+      "end": "OUTP",
+      "readback_ref": "synthetic path evidence",
+      "type": "series_path",
+      "segments": [
+        {
+          "layer": "SD",
+          "length_um": 120,
+          "width_um": 20,
+          "width_method": "constant_or_conservative_min"
+        },
+        {
+          "layer": "U",
+          "length_um": 100,
+          "width_um": 25,
+          "width_method": "constant_or_conservative_min"
+        }
+      ],
+      "via_arrays": [
+        {
+          "type": "SD-U",
+          "count": 2,
+          "equal_sharing": true
+        }
+      ],
+      "other_series_R_ohm": [
+        1,
+        3
+      ],
+      "contact_source": "synthetic access resistance interval"
+    }
+  ],
+  "couplings": [
+    {
+      "id": "IP_OUTM",
+      "nets": [
+        "IP",
+        "OUTM"
+      ],
+      "layer_pair": "G-SD",
+      "readback_ref": "synthetic classified overlap and edge",
+      "area_um2": {
+        "intrinsic": 100,
+        "intentional": 0,
+        "extra": 20
+      },
+      "extra_edge_um": 10
+    },
+    {
+      "id": "IP_OUTP",
+      "nets": [
+        "IP",
+        "OUTP"
+      ],
+      "layer_pair": "G-SD",
+      "readback_ref": "synthetic classified overlap and edge",
+      "area_um2": {
+        "intrinsic": 100,
+        "intentional": 0,
+        "extra": 20
+      },
+      "extra_edge_um": 10
+    },
+    {
+      "id": "IM_OUTM",
+      "nets": [
+        "IM",
+        "OUTM"
+      ],
+      "layer_pair": "G-SD",
+      "readback_ref": "synthetic classified overlap and edge",
+      "area_um2": {
+        "intrinsic": 100,
+        "intentional": 0,
+        "extra": 20
+      },
+      "extra_edge_um": 10
+    },
+    {
+      "id": "IM_OUTP",
+      "nets": [
+        "IM",
+        "OUTP"
+      ],
+      "layer_pair": "G-SD",
+      "readback_ref": "synthetic classified overlap and edge",
+      "area_um2": {
+        "intrinsic": 100,
+        "intentional": 0,
+        "extra": 20
+      },
+      "extra_edge_um": 10
+    }
+  ]
+}
